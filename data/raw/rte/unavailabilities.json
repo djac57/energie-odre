@@ -166825,12 +166825,12 @@
 },
 "EDF-05470_EDF_T_00344229":{
 "eic":"17W100P100P0123T",
-"end":"2026-11-28T23:00:00Z",
+"end":"2026-11-29T06:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":890,
 "name":"DAMPIERRE 4",
-"pub":"2026-11-28T07:08:13Z",
+"pub":"2026-11-28T15:34:50Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 920 MW\n--------\nUnit is currently ramping up by steps\nNext step : 920 MW.",
 "start":"2026-11-24T04:00:00Z",
@@ -166838,11 +166838,11 @@
 "steps":[
 [
 "2026-11-24T04:00:00Z",
-"2026-11-28T23:00:00Z",
+"2026-11-29T06:00:00Z",
 96
 ]
 ],
-"v":18
+"v":19
 },
 "EDF-05470_EDF_T_00344314":{
 "eic":"17W100P100P0175A",
