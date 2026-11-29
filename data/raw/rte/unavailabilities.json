@@ -165292,12 +165292,12 @@
 },
 "EDF-05470_EDF_T_00340024":{
 "eic":"17W100P100P01012",
-"end":"2026-11-29T22:00:00Z",
+"end":"2026-11-30T22:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":1300,
 "name":"CATTENOM 1",
-"pub":"2026-11-27T12:02:48Z",
+"pub":"2026-11-29T16:14:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
 "start":"2026-11-06T05:23:00Z",
@@ -165305,11 +165305,11 @@
 "steps":[
 [
 "2026-11-06T05:23:00Z",
-"2026-11-29T22:00:00Z",
+"2026-11-30T22:00:00Z",
 1300
 ]
 ],
-"v":6
+"v":7
 },
 "EDF-05470_EDF_T_00340053":{
 "eic":"17W100P100P0109N",
@@ -166888,12 +166888,12 @@
 },
 "EDF-05470_EDF_T_00344229":{
 "eic":"17W100P100P0123T",
-"end":"2026-11-29T23:00:00Z",
+"end":"2026-11-30T06:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":890,
 "name":"DAMPIERRE 4",
-"pub":"2026-11-29T09:20:48Z",
+"pub":"2026-11-29T19:04:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 920 MW\n--------\nUnit is currently ramping up by steps\nNext step : 920 MW.",
 "start":"2026-11-24T04:00:00Z",
@@ -166901,11 +166901,11 @@
 "steps":[
 [
 "2026-11-24T04:00:00Z",
-"2026-11-29T23:00:00Z",
+"2026-11-30T06:00:00Z",
 96
 ]
 ],
-"v":21
+"v":23
 },
 "EDF-05470_EDF_T_00344314":{
 "eic":"17W100P100P0175A",
@@ -167350,12 +167350,12 @@
 },
 "EDF-05470_EDF_T_00345555":{
 "eic":"17W100P100P0123T",
-"end":"2026-11-29T18:00:00Z",
+"end":"2026-11-30T03:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":890,
 "name":"DAMPIERRE 4",
-"pub":"2026-11-29T09:21:48Z",
+"pub":"2026-11-29T19:03:48Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-11-29T09:19:00Z",
@@ -167363,11 +167363,11 @@
 "steps":[
 [
 "2026-11-29T09:19:00Z",
-"2026-11-29T18:00:00Z",
+"2026-11-30T03:00:00Z",
 96
 ]
 ],
-"v":1
+"v":3
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
@@ -177537,6 +177537,27 @@
 "2026-11-23T15:12:00Z",
 "2026-12-09T22:59:00Z",
 435
+]
+],
+"v":2
+},
+"TDE-20261129_500046400":{
+"eic":"17W000001023704Q",
+"end":"2026-11-29T18:00:00Z",
+"fuel":"FOSSIL_GAS",
+"kind":"UNPLANNED",
+"mw":446,
+"name":"COMPAGNIE ELECTRIQUE DE BRETAGNE",
+"pub":"2026-11-29T17:04:49Z",
+"reason":"FAILURE",
+"remarks":"",
+"start":"2026-11-29T15:52:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-11-29T15:52:00Z",
+"2026-11-29T18:00:00Z",
+446
 ]
 ],
 "v":2
