@@ -109493,6 +109493,27 @@
 ],
 "v":2
 },
+"EDF-05470_EDF_H_00136228":{
+"eic":"17W100P100P0059C",
+"end":"2026-11-29T08:42:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":152,
+"name":"GRAND MAISON 1",
+"pub":"2026-11-29T02:50:50Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-11-29T02:42:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-11-29T02:42:00Z",
+"2026-11-29T08:42:00Z",
+152
+]
+],
+"v":1
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
@@ -163066,12 +163087,12 @@
 },
 "EDF-05470_EDF_T_00336446":{
 "eic":"17W100P100P0144L",
-"end":"2026-11-29T03:00:00Z",
+"end":"2026-11-29T01:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":1330,
 "name":"PENLY 2",
-"pub":"2026-11-28T09:42:50Z",
+"pub":"2026-11-29T01:20:48Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-11-22T22:30:00Z",
@@ -163079,11 +163100,11 @@
 "steps":[
 [
 "2026-11-22T22:30:00Z",
-"2026-11-29T03:00:00Z",
+"2026-11-29T01:30:00Z",
 1330
 ]
 ],
-"v":8
+"v":9
 },
 "EDF-05470_EDF_T_00336447":{
 "eic":"17W100P100P0136K",
@@ -166825,12 +166846,12 @@
 },
 "EDF-05470_EDF_T_00344229":{
 "eic":"17W100P100P0123T",
-"end":"2026-11-29T06:00:00Z",
+"end":"2026-11-29T13:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":890,
 "name":"DAMPIERRE 4",
-"pub":"2026-11-28T15:34:50Z",
+"pub":"2026-11-28T23:04:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 920 MW\n--------\nUnit is currently ramping up by steps\nNext step : 920 MW.",
 "start":"2026-11-24T04:00:00Z",
@@ -166838,11 +166859,11 @@
 "steps":[
 [
 "2026-11-24T04:00:00Z",
-"2026-11-29T06:00:00Z",
+"2026-11-29T13:00:00Z",
 96
 ]
 ],
-"v":19
+"v":20
 },
 "EDF-05470_EDF_T_00344314":{
 "eic":"17W100P100P0175A",
