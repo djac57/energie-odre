@@ -25432,24 +25432,24 @@
 },
 "EC-EDF-05470-EDF-T-00103314":{
 "eic":"17W100P100P0175A",
-"end":"2027-05-02T22:00:00Z",
+"end":"2027-05-09T22:00:00Z",
 "fuel":"FOSSIL_GAS",
 "kind":"PLANNED",
 "mw":465,
 "name":"MARTIGUES PONTEAU 6",
-"pub":"2026-07-03T13:43:32Z",
+"pub":"2026-11-30T14:48:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"After its restart, the plant will proceed to qualification tests at various load thresholds during 1 day(s).\n-------------------------------------\nAprès son recouplage, la tranche effectuera des essais de requalification à des paliers de charge variable pendant 1 jour(s).",
+"remarks":"After its restart, the plant will proceed to qualification tests at various load thresholds during 2 day(s).\n-------------------------------------\nAprès son recouplage, la tranche effectuera des essais de requalification à des paliers de charge variable pendant 2 jour(s).",
 "start":"2027-04-09T22:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2027-04-09T22:00:00Z",
-"2027-05-02T22:00:00Z",
+"2027-05-09T22:00:00Z",
 465
 ]
 ],
-"v":4
+"v":5
 },
 "EC-EDF-05470-EDF-T-00104252":{
 "eic":"17W100P100P0093C",
@@ -30724,24 +30724,24 @@
 },
 "EDF-05470_EDF_H_00112482":{
 "eic":"17W100P100P0060R",
-"end":"2026-11-30T16:00:00Z",
+"end":"2026-11-30T15:00:00Z",
 "fuel":"HYDRO_PUMPED_STORAGE",
 "kind":"PLANNED",
 "mw":170,
 "name":"GRAND MAISON 11",
-"pub":"2026-11-12T15:49:42Z",
+"pub":"2026-11-30T15:05:50Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-11-30T12:30:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-11-30T12:30:00Z",
-"2026-11-30T16:00:00Z",
+"2026-11-30T15:00:00Z",
 170
 ]
 ],
-"v":2
+"v":3
 },
 "EDF-05470_EDF_H_00112486":{
 "eic":"17W100P100P0068B",
@@ -87256,12 +87256,12 @@
 },
 "EDF-05470_EDF_H_00130853":{
 "eic":"17W100P100P0061P",
-"end":"2026-12-03T16:00:00Z",
+"end":"2026-12-04T16:00:00Z",
 "fuel":"HYDRO_PUMPED_STORAGE",
 "kind":"PLANNED",
 "mw":152,
 "name":"GRAND MAISON 2",
-"pub":"2026-11-20T16:58:47Z",
+"pub":"2026-11-30T15:23:13Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-08-31T06:00:00Z",
@@ -87269,11 +87269,11 @@
 "steps":[
 [
 "2026-08-31T06:00:00Z",
-"2026-12-03T16:00:00Z",
+"2026-12-04T16:00:00Z",
 152
 ]
 ],
-"v":6
+"v":7
 },
 "EDF-05470_EDF_H_00130863":{
 "eic":"17W100B100P0287S",
@@ -177768,6 +177768,27 @@
 "2026-07-03T08:00:00Z",
 "2026-07-03T09:00:00Z",
 240
+]
+],
+"v":1
+},
+"TGE-17X0000023720661_outage_03122026":{
+"eic":"17W000002385265P",
+"end":"2026-12-03T16:00:00Z",
+"fuel":"OTHER",
+"kind":"PLANNED",
+"mw":240,
+"name":"CERNAY",
+"pub":"2026-11-30T15:32:50Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"activités de maintenance\n\t-------------------------------------\n\tmaintenance activities",
+"start":"2026-12-03T07:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-03T07:00:00Z",
+"2026-12-03T16:00:00Z",
+111
 ]
 ],
 "v":1
