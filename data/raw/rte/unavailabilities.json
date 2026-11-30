@@ -166888,12 +166888,12 @@
 },
 "EDF-05470_EDF_T_00344229":{
 "eic":"17W100P100P0123T",
-"end":"2026-11-30T06:00:00Z",
+"end":"2026-11-30T07:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":890,
 "name":"DAMPIERRE 4",
-"pub":"2026-11-29T19:04:49Z",
+"pub":"2026-11-29T22:40:52Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 920 MW\n--------\nUnit is currently ramping up by steps\nNext step : 920 MW.",
 "start":"2026-11-24T04:00:00Z",
@@ -166901,11 +166901,11 @@
 "steps":[
 [
 "2026-11-24T04:00:00Z",
-"2026-11-30T06:00:00Z",
+"2026-11-30T07:00:00Z",
 96
 ]
 ],
-"v":23
+"v":24
 },
 "EDF-05470_EDF_T_00344314":{
 "eic":"17W100P100P0175A",
@@ -167350,12 +167350,12 @@
 },
 "EDF-05470_EDF_T_00345555":{
 "eic":"17W100P100P0123T",
-"end":"2026-11-30T03:00:00Z",
+"end":"2026-11-30T07:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":890,
 "name":"DAMPIERRE 4",
-"pub":"2026-11-29T19:03:48Z",
+"pub":"2026-11-29T22:40:50Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-11-29T09:19:00Z",
@@ -167363,11 +167363,53 @@
 "steps":[
 [
 "2026-11-29T09:19:00Z",
-"2026-11-30T03:00:00Z",
+"2026-11-30T07:00:00Z",
 96
 ]
 ],
-"v":3
+"v":4
+},
+"EDF-05470_EDF_T_00345657":{
+"eic":"17W100P100P0123T",
+"end":"2026-11-30T09:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":890,
+"name":"DAMPIERRE 4",
+"pub":"2026-11-29T22:41:50Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Baisse avant arrêt\nBaisse à 50 MW : (30 min) - palier à 50 MW : (1 h)  baisse jusqu'à découplage\n--------\nUnit Ramping down before outage\nRamp down to 50 MW : (30 min)  - threshold at 50 MW : (1 h) ramp down until decoupling.",
+"start":"2026-11-30T07:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-11-30T07:00:00Z",
+"2026-11-30T09:00:00Z",
+840
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00345658":{
+"eic":"17W100P100P0123T",
+"end":"2026-12-03T23:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":890,
+"name":"DAMPIERRE 4",
+"pub":"2026-11-29T22:42:49Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"",
+"start":"2026-11-30T09:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-11-30T09:00:00Z",
+"2026-12-03T23:00:00Z",
+890
+]
+],
+"v":1
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
