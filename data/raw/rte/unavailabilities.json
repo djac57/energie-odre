@@ -13166,27 +13166,6 @@
 ],
 "v":3
 },
-"CNR-LN262145-17001U06-1-1":{
-"eic":"17W100P100P1739M",
-"end":"2026-12-03T09:00:00Z",
-"fuel":"HYDRO_RUN_OF_RIVER_AND_POUNDAGE",
-"kind":"PLANNED",
-"mw":32,
-"name":"LOGIS-NEUF G6",
-"pub":"2026-11-26T14:34:50Z",
-"reason":"FORESEEN_MAINTENANCE",
-"remarks":"",
-"start":"2026-12-03T08:00:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2026-12-03T08:00:00Z",
-"2026-12-03T09:00:00Z",
-32
-]
-],
-"v":3
-},
 "CNR-MO251671-18001U01-1-1":{
 "eic":"17W100P100P1485R",
 "end":"2025-10-17T16:00:00Z",
@@ -24907,24 +24886,24 @@
 },
 "EC-EDF-05470-EDF-T-00099868":{
 "eic":"17W100P100P0152M",
-"end":"2026-12-02T23:00:00Z",
+"end":"2026-12-03T09:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"TRICASTIN 3",
-"pub":"2026-12-01T10:08:49Z",
+"pub":"2026-12-02T18:42:50Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.\nLa remontée durera au moins 48h.\nRetour anticipé d'arrêt programmé, sous réserve d'accord du gestionnaire de réseau de transport.\nPremier palier à atteindre : 202 MW.\n-\nAfter its restart, the plant",
+"remarks":"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.\nLa remontée durera au moins 48h.\nPremier palier à atteindre : 388 MW.\n-\nAfter its restart, the plant will gradually return by various load threshold to full power.\nThe ramp-up period will take at l",
 "start":"2026-08-28T22:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-08-28T22:00:00Z",
-"2026-12-02T23:00:00Z",
+"2026-12-03T09:30:00Z",
 915
 ]
 ],
-"v":10
+"v":13
 },
 "EC-EDF-05470-EDF-T-00099875":{
 "eic":"17W100P100P0122V",
@@ -32173,12 +32152,12 @@
 },
 "EDF-05470_EDF_H_00112740":{
 "eic":"17W100P100P0050U",
-"end":"2026-11-30T07:00:00Z",
+"end":"2026-12-14T07:00:00Z",
 "fuel":"HYDRO_RUN_OF_RIVER_AND_POUNDAGE",
 "kind":"PLANNED",
 "mw":106,
 "name":"CHASTANG 3",
-"pub":"2026-10-20T09:42:36Z",
+"pub":"2026-12-02T16:04:50Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-02-23T07:00:00Z",
@@ -32186,11 +32165,11 @@
 "steps":[
 [
 "2026-02-23T07:00:00Z",
-"2026-11-30T07:00:00Z",
+"2026-12-14T07:00:00Z",
 106
 ]
 ],
-"v":6
+"v":7
 },
 "EDF-05470_EDF_H_00112744":{
 "eic":"17W100P100P0050U",
@@ -32199,19 +32178,19 @@
 "kind":"PLANNED",
 "mw":106,
 "name":"CHASTANG 3",
-"pub":"2026-10-22T10:00:36Z",
+"pub":"2026-12-02T16:05:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Des variations de puissance pour essais sont possibles --- Power variations are expected due to tests",
-"start":"2026-11-30T07:00:00Z",
+"start":"2026-12-14T07:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-11-30T07:00:00Z",
+"2026-12-14T07:00:00Z",
 "2026-12-31T16:00:00Z",
 106
 ]
 ],
-"v":4
+"v":5
 },
 "EDF-05470_EDF_H_00112853":{
 "eic":"17W100P100P0080L",
@@ -106471,24 +106450,24 @@
 },
 "EDF-05470_EDF_H_00135675":{
 "eic":"17W100P100P0084D",
-"end":"2026-12-02T16:00:00Z",
+"end":"2026-12-02T14:50:00Z",
 "fuel":"HYDRO_PUMPED_STORAGE",
 "kind":"PLANNED",
 "mw":152,
 "name":"SUPER BISSORTE 3",
-"pub":"2026-11-10T14:23:49Z",
+"pub":"2026-12-02T14:54:49Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-02T06:30:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-02T06:30:00Z",
-"2026-12-02T16:00:00Z",
+"2026-12-02T14:50:00Z",
 152
 ]
 ],
-"v":1
+"v":3
 },
 "EDF-05470_EDF_H_00135677":{
 "eic":"17W100P100P0301V",
@@ -109640,27 +109619,6 @@
 ],
 "v":4
 },
-"EDF-05470_EDF_H_00136244":{
-"eic":"17W100P100P0312Q",
-"end":"2026-12-07T16:00:00Z",
-"fuel":"HYDRO_RUN_OF_RIVER_AND_POUNDAGE",
-"kind":"PLANNED",
-"mw":124,
-"name":"RANDENS",
-"pub":"2026-12-01T08:31:48Z",
-"reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Des variations de puissance pour essais sont possibles --- Power variations are expected due to tests",
-"start":"2026-12-07T09:00:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2026-12-07T09:00:00Z",
-"2026-12-07T16:00:00Z",
-124
-]
-],
-"v":1
-},
 "EDF-05470_EDF_H_00136269":{
 "eic":"17W100P100P0296Z",
 "end":"2026-12-01T15:00:00Z",
@@ -109684,24 +109642,24 @@
 },
 "EDF-05470_EDF_H_00136285":{
 "eic":"17W100P100P0063L",
-"end":"2026-12-02T02:46:00Z",
+"end":"2026-12-01T23:20:00Z",
 "fuel":"HYDRO_PUMPED_STORAGE",
 "kind":"UNPLANNED",
 "mw":152,
 "name":"GRAND MAISON 3",
-"pub":"2026-12-01T20:55:54Z",
+"pub":"2026-12-02T00:25:49Z",
 "reason":"FAILURE",
 "remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
 "start":"2026-12-01T20:46:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-01T20:46:00Z",
-"2026-12-02T02:46:00Z",
+"2026-12-01T23:20:00Z",
 152
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_H_00136286":{
 "eic":"17W100P100P02829",
@@ -109741,6 +109699,90 @@
 "2026-12-01T22:54:00Z",
 "2026-12-01T23:41:00Z",
 240
+]
+],
+"v":2
+},
+"EDF-05470_EDF_H_00136300":{
+"eic":"17W100P100P03574",
+"end":"2026-12-03T16:00:00Z",
+"fuel":"HYDRO_WATER_RESERVOIR",
+"kind":"UNPLANNED",
+"mw":100,
+"name":"BATHIE 2",
+"pub":"2026-12-02T15:57:05Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-02T06:30:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-02T06:30:00Z",
+"2026-12-03T16:00:00Z",
+100
+]
+],
+"v":5
+},
+"EDF-05470_EDF_H_00136303":{
+"eic":"17W100P100P0297X",
+"end":"2026-12-04T16:00:00Z",
+"fuel":"HYDRO_WATER_RESERVOIR",
+"kind":"PLANNED",
+"mw":132,
+"name":"SAINTE CROIX",
+"pub":"2026-12-02T12:56:49Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"",
+"start":"2026-12-04T12:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-04T12:00:00Z",
+"2026-12-04T16:00:00Z",
+132
+]
+],
+"v":1
+},
+"EDF-05470_EDF_H_00136307":{
+"eic":"17W100P100P00885",
+"end":"2026-12-14T11:30:00Z",
+"fuel":"HYDRO_WATER_RESERVOIR",
+"kind":"PLANNED",
+"mw":182,
+"name":"VILLARODIN 2",
+"pub":"2026-12-02T14:53:48Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Des variations de puissance pour essais sont possibles --- Power variations are expected due to tests",
+"start":"2026-12-14T06:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-14T06:00:00Z",
+"2026-12-14T11:30:00Z",
+182
+]
+],
+"v":1
+},
+"EDF-05470_EDF_H_00136315":{
+"eic":"17W100P100P0080L",
+"end":"2026-12-02T20:29:00Z",
+"fuel":"HYDRO_WATER_RESERVOIR",
+"kind":"UNPLANNED",
+"mw":124,
+"name":"SISTERON 1",
+"pub":"2026-12-02T20:54:49Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-02T19:36:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-02T19:36:00Z",
+"2026-12-02T20:29:00Z",
+124
 ]
 ],
 "v":2
@@ -153511,12 +153553,12 @@
 },
 "EDF-05470_EDF_T_00320878":{
 "eic":"17W100P100P0173E",
-"end":"2026-12-02T08:00:00Z",
+"end":"2026-12-02T09:00:00Z",
 "fuel":"FOSSIL_GAS",
 "kind":"UNPLANNED",
 "mw":427,
 "name":"BLENOD 5",
-"pub":"2026-12-01T16:24:48Z",
+"pub":"2026-12-02T07:39:49Z",
 "reason":"FAILURE",
 "remarks":"Après son recouplage, la tranche effectuera des essais de requalification à des paliers de charge variable pendant 7 jours.\n--------\nAfter its restart, the plant will proceed to qualification tests at various load thresholds during 7 days.",
 "start":"2026-08-16T04:01:00Z",
@@ -153524,11 +153566,11 @@
 "steps":[
 [
 "2026-08-16T04:01:00Z",
-"2026-12-02T08:00:00Z",
+"2026-12-02T09:00:00Z",
 427
 ]
 ],
-"v":8
+"v":9
 },
 "EDF-05470_EDF_T_00320882":{
 "eic":"17W100P100P0108P",
@@ -167607,9 +167649,9 @@
 "kind":"PLANNED",
 "mw":915,
 "name":"ST LAURENT 1",
-"pub":"2026-12-01T08:38:10Z",
-"reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Sous réserve accord RTE.\n-------------------------------------\nSubject to TSO agreement.",
+"pub":"2026-12-02T09:23:54Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"",
 "start":"2026-12-12T01:00:00Z",
 "status":"ACTIVE",
 "steps":[
@@ -167619,7 +167661,7 @@
 915
 ]
 ],
-"v":3
+"v":4
 },
 "EDF-05470_EDF_T_00345891":{
 "eic":"17W100P100P01012",
@@ -167733,19 +167775,19 @@
 "kind":"PLANNED",
 "mw":427,
 "name":"BLENOD 5",
-"pub":"2026-12-01T16:56:48Z",
+"pub":"2026-12-02T11:22:13Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Essais de requalification, avec variations de puissance\n--------\nCheck tests, with load variations.",
-"start":"2026-12-02T08:00:00Z",
+"start":"2026-12-02T09:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-02T08:00:00Z",
+"2026-12-02T09:00:00Z",
 "2026-12-09T08:00:00Z",
-402
+427
 ]
 ],
-"v":2
+"v":4
 },
 "EDF-05470_EDF_T_00346139":{
 "eic":"17W100P100P0174C",
@@ -167791,12 +167833,12 @@
 },
 "EDF-05470_EDF_T_00346152":{
 "eic":"17W100P100P0174C",
-"end":"2026-12-02T01:00:00Z",
+"end":"2026-12-02T01:30:00Z",
 "fuel":"FOSSIL_GAS",
 "kind":"PLANNED",
 "mw":465,
 "name":"MARTIGUES PONTEAU 5",
-"pub":"2026-12-01T23:32:50Z",
+"pub":"2026-12-02T01:17:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Indisponibilité fortuite\n--------\nForced unavailability.",
 "start":"2026-12-01T23:30:00Z",
@@ -167804,8 +167846,92 @@
 "steps":[
 [
 "2026-12-01T23:30:00Z",
-"2026-12-02T01:00:00Z",
+"2026-12-02T01:30:00Z",
 465
+]
+],
+"v":2
+},
+"EDF-05470_EDF_T_00346165":{
+"eic":"17W100P100P0174C",
+"end":"2026-12-02T09:12:00Z",
+"fuel":"FOSSIL_GAS",
+"kind":"PLANNED",
+"mw":465,
+"name":"MARTIGUES PONTEAU 5",
+"pub":"2026-12-02T09:13:48Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Indisponibilité fortuite\n--------\nForced unavailability.",
+"start":"2026-12-02T02:43:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-02T02:43:00Z",
+"2026-12-02T09:12:00Z",
+465
+]
+],
+"v":3
+},
+"EDF-05470_EDF_T_00346190":{
+"eic":"17W100P100P00958",
+"end":"2026-12-04T02:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":910,
+"name":"BLAYAIS 4",
+"pub":"2026-12-02T06:53:48Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Essai programmé.\n--------\nPlanned test.",
+"start":"2026-12-04T01:30:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-04T01:30:00Z",
+"2026-12-04T02:00:00Z",
+470
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00346191":{
+"eic":"17W100P100P0136K",
+"end":"2026-12-04T03:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":910,
+"name":"GRAVELINES 6",
+"pub":"2026-12-02T06:54:50Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Essai programmé.\n--------\nPlanned test.",
+"start":"2026-12-04T02:30:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-04T02:30:00Z",
+"2026-12-04T03:00:00Z",
+455
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00346215":{
+"eic":"17W100P100P0120Z",
+"end":"2026-12-04T01:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":890,
+"name":"DAMPIERRE 1",
+"pub":"2026-12-02T06:52:07Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Essai programmé.\n--------\nPlanned test.",
+"start":"2026-12-04T00:30:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-04T00:30:00Z",
+"2026-12-04T01:00:00Z",
+460
 ]
 ],
 "v":1
@@ -177751,27 +177877,6 @@
 ],
 "v":2
 },
-"TDE-20261022_200046410":{
-"eic":"17W100P100P0318E",
-"end":"2027-04-28T21:59:00Z",
-"fuel":"FOSSIL_GAS",
-"kind":"PLANNED",
-"mw":411,
-"name":"BAYET MORANDES (LES)",
-"pub":"2026-10-22T08:34:35Z",
-"reason":"FORESEEN_MAINTENANCE",
-"remarks":"",
-"start":"2027-04-09T22:00:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2027-04-09T22:00:00Z",
-"2027-04-28T21:59:00Z",
-411
-]
-],
-"v":1
-},
 "TDE-20261023_300052330":{
 "eic":"17W100P100P0341J",
 "end":"2030-06-30T21:59:00Z",
@@ -178128,6 +178233,27 @@
 ]
 ],
 "v":2
+},
+"TDE-20261202_200048120":{
+"eic":"17W100P100P0318E",
+"end":"2027-05-05T21:59:00Z",
+"fuel":"FOSSIL_GAS",
+"kind":"PLANNED",
+"mw":411,
+"name":"BAYET MORANDES (LES)",
+"pub":"2026-12-02T12:47:49Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"",
+"start":"2027-04-16T22:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2027-04-16T22:00:00Z",
+"2027-05-05T21:59:00Z",
+411
+]
+],
+"v":1
 },
 "TGE-17X0000023720661_outage_01072026":{
 "eic":"17W000002385265P",
