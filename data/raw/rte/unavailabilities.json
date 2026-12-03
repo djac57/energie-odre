@@ -167894,27 +167894,6 @@
 ],
 "v":1
 },
-"EDF-05470_EDF_T_00346191":{
-"eic":"17W100P100P0136K",
-"end":"2026-12-04T03:00:00Z",
-"fuel":"NUCLEAR",
-"kind":"PLANNED",
-"mw":910,
-"name":"GRAVELINES 6",
-"pub":"2026-12-02T06:54:50Z",
-"reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Essai programmé.\n--------\nPlanned test.",
-"start":"2026-12-04T02:30:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2026-12-04T02:30:00Z",
-"2026-12-04T03:00:00Z",
-455
-]
-],
-"v":1
-},
 "EDF-05470_EDF_T_00346215":{
 "eic":"17W100P100P0120Z",
 "end":"2026-12-04T01:00:00Z",

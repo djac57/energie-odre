@@ -1043,7 +1043,15 @@
 "region": "Auvergne-Rhône-Alpes",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 2.95,
+"vent": 3.45425,
+"rayonnement": 66.64204166666667,
+"n": 240
+},
+{
+"region": "Auvergne-Rhône-Alpes",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 2.99,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -1067,7 +1075,7 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2016-03",
 "mois": null,
-"vent": 5.770604838709678,
+"vent": 5.770604838709677,
 "rayonnement": 139.1596370967742,
 "n": 248
 },
@@ -1284,7 +1292,7 @@
 "date_format(date,'yyyy-MM')": "2018-06",
 "mois": null,
 "vent": 4.142708333333333,
-"rayonnement": 266.9209166666667,
+"rayonnement": 266.92091666666664,
 "n": 240
 },
 {
@@ -1476,7 +1484,7 @@
 "date_format(date,'yyyy-MM')": "2020-06",
 "mois": null,
 "vent": 4.21625,
-"rayonnement": 247.53775,
+"rayonnement": 247.53775000000002,
 "n": 240
 },
 {
@@ -1539,7 +1547,7 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2021-02",
 "mois": null,
-"vent": 5.6403125,
+"vent": 5.640312499999999,
 "rayonnement": 92.83857142857143,
 "n": 224
 },
@@ -1563,7 +1571,7 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2021-05",
 "mois": null,
-"vent": 5.5935483870967735,
+"vent": 5.593548387096774,
 "rayonnement": 212.10270161290322,
 "n": 248
 },
@@ -1628,7 +1636,7 @@
 "date_format(date,'yyyy-MM')": "2022-01",
 "mois": null,
 "vent": 5.193508064516129,
-"rayonnement": 52.0183870967742,
+"rayonnement": 52.01838709677419,
 "n": 248
 },
 {
@@ -1699,7 +1707,7 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2022-10",
 "mois": null,
-"vent": 4.885524193548386,
+"vent": 4.885524193548387,
 "rayonnement": 111.76834677419355,
 "n": 248
 },
@@ -1860,7 +1868,7 @@
 "date_format(date,'yyyy-MM')": "2024-06",
 "mois": null,
 "vent": 4.183458333333333,
-"rayonnement": 238.85679166666665,
+"rayonnement": 238.85679166666668,
 "n": 240
 },
 {
@@ -1884,7 +1892,7 @@
 "date_format(date,'yyyy-MM')": "2024-09",
 "mois": null,
 "vent": 4.971125,
-"rayonnement": 154.29679166666668,
+"rayonnement": 154.29679166666665,
 "n": 240
 },
 {
@@ -1924,7 +1932,7 @@
 "date_format(date,'yyyy-MM')": "2025-02",
 "mois": null,
 "vent": 4.441116071428572,
-"rayonnement": 92.61116071428572,
+"rayonnement": 92.6111607142857,
 "n": 224
 },
 {
@@ -1939,7 +1947,7 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2025-04",
 "mois": null,
-"vent": 4.797541666666667,
+"vent": 4.797541666666666,
 "rayonnement": 206.82479166666664,
 "n": 240
 },
@@ -1995,7 +2003,7 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2025-11",
 "mois": null,
-"vent": 5.221583333333332,
+"vent": 5.221583333333333,
 "rayonnement": 58.85545833333333,
 "n": 240
 },
@@ -2019,7 +2027,7 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2026-02",
 "mois": null,
-"vent": 6.3846428571428575,
+"vent": 6.384642857142857,
 "rayonnement": 73.73660714285714,
 "n": 224
 },
@@ -2091,7 +2099,15 @@
 "region": "Bourgogne-Franche-Comté",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 5.95,
+"vent": 5.830375,
+"rayonnement": 59.21395833333334,
+"n": 240
+},
+{
+"region": "Bourgogne-Franche-Comté",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 4.23,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -2108,7 +2124,7 @@
 "date_format(date,'yyyy-MM')": "2016-02",
 "mois": null,
 "vent": 9.946336206896552,
-"rayonnement": 74.72331896551725,
+"rayonnement": 74.72331896551724,
 "n": 232
 },
 {
@@ -2300,14 +2316,14 @@
 "date_format(date,'yyyy-MM')": "2018-02",
 "mois": null,
 "vent": 8.452321428571429,
-"rayonnement": 90.10941964285713,
+"rayonnement": 90.10941964285715,
 "n": 224
 },
 {
 "region": "Bretagne",
 "date_format(date,'yyyy-MM')": "2018-03",
 "mois": null,
-"vent": 8.594717741935485,
+"vent": 8.594717741935483,
 "rayonnement": 116.84891129032258,
 "n": 248
 },
@@ -2436,7 +2452,7 @@
 "date_format(date,'yyyy-MM')": "2019-07",
 "mois": null,
 "vent": 5.940282258064516,
-"rayonnement": 283.8666532258065,
+"rayonnement": 283.86665322580643,
 "n": 248
 },
 {
@@ -2780,7 +2796,7 @@
 "date_format(date,'yyyy-MM')": "2023-02",
 "mois": null,
 "vent": 6.095848214285715,
-"rayonnement": 92.40535714285716,
+"rayonnement": 92.40535714285714,
 "n": 224
 },
 {
@@ -2932,7 +2948,7 @@
 "date_format(date,'yyyy-MM')": "2024-09",
 "mois": null,
 "vent": 6.65625,
-"rayonnement": 158.66333333333333,
+"rayonnement": 158.66333333333336,
 "n": 240
 },
 {
@@ -2972,7 +2988,7 @@
 "date_format(date,'yyyy-MM')": "2025-02",
 "mois": null,
 "vent": 7.195892857142858,
-"rayonnement": 84.30160714285714,
+"rayonnement": 84.30160714285715,
 "n": 224
 },
 {
@@ -3068,7 +3084,7 @@
 "date_format(date,'yyyy-MM')": "2026-02",
 "mois": null,
 "vent": 9.870312499999999,
-"rayonnement": 71.89383928571428,
+"rayonnement": 71.8938392857143,
 "n": 224
 },
 {
@@ -3139,7 +3155,15 @@
 "region": "Bretagne",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 8.27,
+"vent": 8.078333333333333,
+"rayonnement": 61.24941666666667,
+"n": 240
+},
+{
+"region": "Bretagne",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 7.72,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -3236,7 +3260,7 @@
 "date_format(date,'yyyy-MM')": "2016-12",
 "mois": null,
 "vent": 4.657862903225807,
-"rayonnement": 44.42318548387097,
+"rayonnement": 44.423185483870974,
 "n": 248
 },
 {
@@ -3595,7 +3619,7 @@
 "region": "Centre-Val de Loire",
 "date_format(date,'yyyy-MM')": "2020-09",
 "mois": null,
-"vent": 4.939083333333333,
+"vent": 4.9390833333333335,
 "rayonnement": 167.37354166666668,
 "n": 240
 },
@@ -3635,7 +3659,7 @@
 "region": "Centre-Val de Loire",
 "date_format(date,'yyyy-MM')": "2021-02",
 "mois": null,
-"vent": 6.586160714285714,
+"vent": 6.5861607142857155,
 "rayonnement": 88.66986607142857,
 "n": 224
 },
@@ -3643,8 +3667,8 @@
 "region": "Centre-Val de Loire",
 "date_format(date,'yyyy-MM')": "2021-03",
 "mois": null,
-"vent": 6.456532258064516,
-"rayonnement": 144.14596774193546,
+"vent": 6.456532258064517,
+"rayonnement": 144.1459677419355,
 "n": 248
 },
 {
@@ -3860,7 +3884,7 @@
 "date_format(date,'yyyy-MM')": "2023-06",
 "mois": null,
 "vent": 4.703,
-"rayonnement": 291.1575833333334,
+"rayonnement": 291.1575833333333,
 "n": 240
 },
 {
@@ -3988,7 +4012,7 @@
 "date_format(date,'yyyy-MM')": "2024-10",
 "mois": null,
 "vent": 5.823548387096774,
-"rayonnement": 92.82479838709678,
+"rayonnement": 92.82479838709679,
 "n": 248
 },
 {
@@ -4148,7 +4172,7 @@
 "date_format(date,'yyyy-MM')": "2026-06",
 "mois": null,
 "vent": 4.939708333333333,
-"rayonnement": 293.7615416666667,
+"rayonnement": 293.76154166666663,
 "n": 240
 },
 {
@@ -4156,7 +4180,7 @@
 "date_format(date,'yyyy-MM')": "2026-07",
 "mois": null,
 "vent": 4.788306451612903,
-"rayonnement": 306.39556451612907,
+"rayonnement": 306.395564516129,
 "n": 248
 },
 {
@@ -4172,7 +4196,7 @@
 "date_format(date,'yyyy-MM')": "2026-09",
 "mois": null,
 "vent": 4.2400416666666665,
-"rayonnement": 179.75233333333335,
+"rayonnement": 179.75233333333333,
 "n": 240
 },
 {
@@ -4187,7 +4211,15 @@
 "region": "Centre-Val de Loire",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 7.02,
+"vent": 6.4883750000000004,
+"rayonnement": 60.166041666666665,
+"n": 240
+},
+{
+"region": "Centre-Val de Loire",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 4.54,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -4316,7 +4348,7 @@
 "date_format(date,'yyyy-MM')": "2017-04",
 "mois": null,
 "vent": 4.270666666666667,
-"rayonnement": 258.3354583333333,
+"rayonnement": 258.33545833333335,
 "n": 240
 },
 {
@@ -4371,7 +4403,7 @@
 "region": "Corse",
 "date_format(date,'yyyy-MM')": "2017-11",
 "mois": null,
-"vent": 5.154708333333333,
+"vent": 5.154708333333334,
 "rayonnement": 89.71116666666667,
 "n": 240
 },
@@ -4404,7 +4436,7 @@
 "date_format(date,'yyyy-MM')": "2018-03",
 "mois": null,
 "vent": 6.10516129032258,
-"rayonnement": 156.40762096774196,
+"rayonnement": 156.40762096774193,
 "n": 248
 },
 {
@@ -4436,7 +4468,7 @@
 "date_format(date,'yyyy-MM')": "2018-07",
 "mois": null,
 "vent": 3.392016129032258,
-"rayonnement": 307.15375,
+"rayonnement": 307.15374999999995,
 "n": 248
 },
 {
@@ -4444,7 +4476,7 @@
 "date_format(date,'yyyy-MM')": "2018-08",
 "mois": null,
 "vent": 3.294773519163763,
-"rayonnement": 268.23118466898956,
+"rayonnement": 268.2311846689895,
 "n": 287
 },
 {
@@ -4452,7 +4484,7 @@
 "date_format(date,'yyyy-MM')": "2018-09",
 "mois": null,
 "vent": 3.6424583333333334,
-"rayonnement": 205.575875,
+"rayonnement": 205.57587500000002,
 "n": 240
 },
 {
@@ -4484,7 +4516,7 @@
 "date_format(date,'yyyy-MM')": "2019-01",
 "mois": null,
 "vent": 4.755725806451613,
-"rayonnement": 83.47100806451611,
+"rayonnement": 83.47100806451614,
 "n": 248
 },
 {
@@ -4580,7 +4612,7 @@
 "date_format(date,'yyyy-MM')": "2020-01",
 "mois": null,
 "vent": 4.216451612903226,
-"rayonnement": 85.01810483870969,
+"rayonnement": 85.01810483870968,
 "n": 248
 },
 {
@@ -4588,7 +4620,7 @@
 "date_format(date,'yyyy-MM')": "2020-02",
 "mois": null,
 "vent": 5.599870689655173,
-"rayonnement": 138.7680603448276,
+"rayonnement": 138.76806034482757,
 "n": 232
 },
 {
@@ -4652,7 +4684,7 @@
 "date_format(date,'yyyy-MM')": "2020-10",
 "mois": null,
 "vent": 5.270362903225807,
-"rayonnement": 134.91181451612906,
+"rayonnement": 134.91181451612903,
 "n": 248
 },
 {
@@ -4707,7 +4739,7 @@
 "region": "Corse",
 "date_format(date,'yyyy-MM')": "2021-05",
 "mois": null,
-"vent": 5.569435483870968,
+"vent": 5.569435483870967,
 "rayonnement": 273.16923387096773,
 "n": 248
 },
@@ -4860,7 +4892,7 @@
 "date_format(date,'yyyy-MM')": "2022-12",
 "mois": null,
 "vent": 4.435564516129032,
-"rayonnement": 69.87,
+"rayonnement": 69.86999999999999,
 "n": 248
 },
 {
@@ -4916,7 +4948,7 @@
 "date_format(date,'yyyy-MM')": "2023-07",
 "mois": null,
 "vent": 4.2982258064516135,
-"rayonnement": 317.6924596774193,
+"rayonnement": 317.6924596774194,
 "n": 248
 },
 {
@@ -4979,7 +5011,7 @@
 "region": "Corse",
 "date_format(date,'yyyy-MM')": "2024-03",
 "mois": null,
-"vent": 5.2135080645161285,
+"vent": 5.213508064516129,
 "rayonnement": 173.57818548387095,
 "n": 248
 },
@@ -5076,7 +5108,7 @@
 "date_format(date,'yyyy-MM')": "2025-03",
 "mois": null,
 "vent": 5.455000000000001,
-"rayonnement": 169.9039516129032,
+"rayonnement": 169.90395161290323,
 "n": 248
 },
 {
@@ -5092,7 +5124,7 @@
 "date_format(date,'yyyy-MM')": "2025-05",
 "mois": null,
 "vent": 4.029233870967742,
-"rayonnement": 279.2922983870968,
+"rayonnement": 279.29229838709676,
 "n": 248
 },
 {
@@ -5108,7 +5140,7 @@
 "date_format(date,'yyyy-MM')": "2025-07",
 "mois": null,
 "vent": 3.961209677419355,
-"rayonnement": 307.6331451612903,
+"rayonnement": 307.63314516129026,
 "n": 248
 },
 {
@@ -5235,7 +5267,15 @@
 "region": "Corse",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 4.67,
+"vent": 6.010708333333333,
+"rayonnement": 86.46504166666666,
+"n": 240
+},
+{
+"region": "Corse",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 4.75,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -5244,7 +5284,7 @@
 "date_format(date,'yyyy-MM')": "2016-01",
 "mois": null,
 "vent": 6.1308502024291505,
-"rayonnement": 38.77643724696357,
+"rayonnement": 38.77643724696356,
 "n": 247
 },
 {
@@ -5452,7 +5492,7 @@
 "date_format(date,'yyyy-MM')": "2018-03",
 "mois": null,
 "vent": 6.12883064516129,
-"rayonnement": 105.64778225806451,
+"rayonnement": 105.64778225806452,
 "n": 248
 },
 {
@@ -5707,7 +5747,7 @@
 "region": "Grand Est",
 "date_format(date,'yyyy-MM')": "2020-11",
 "mois": null,
-"vent": 5.058833333333333,
+"vent": 5.058833333333334,
 "rayonnement": 60.19570833333333,
 "n": 240
 },
@@ -5835,7 +5875,7 @@
 "region": "Grand Est",
 "date_format(date,'yyyy-MM')": "2022-03",
 "mois": null,
-"vent": 5.004395161290322,
+"vent": 5.004395161290323,
 "rayonnement": 163.5136693548387,
 "n": 248
 },
@@ -6092,7 +6132,7 @@
 "date_format(date,'yyyy-MM')": "2024-11",
 "mois": null,
 "vent": 5.175166666666667,
-"rayonnement": 54.02845833333334,
+"rayonnement": 54.02845833333333,
 "n": 240
 },
 {
@@ -6243,7 +6283,7 @@
 "region": "Grand Est",
 "date_format(date,'yyyy-MM')": "2026-06",
 "mois": null,
-"vent": 4.345416666666666,
+"vent": 4.345416666666667,
 "rayonnement": 288.17816666666664,
 "n": 240
 },
@@ -6283,7 +6323,15 @@
 "region": "Grand Est",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 6.12,
+"vent": 5.495125,
+"rayonnement": 52.796416666666666,
+"n": 240
+},
+{
+"region": "Grand Est",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 3.96,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -6460,7 +6508,7 @@
 "date_format(date,'yyyy-MM')": "2017-10",
 "mois": null,
 "vent": 6.323548387096774,
-"rayonnement": 83.93342741935484,
+"rayonnement": 83.93342741935483,
 "n": 248
 },
 {
@@ -6699,7 +6747,7 @@
 "region": "Hauts-de-France",
 "date_format(date,'yyyy-MM')": "2020-04",
 "mois": null,
-"vent": 5.622333333333334,
+"vent": 5.622333333333333,
 "rayonnement": 210.02495833333333,
 "n": 240
 },
@@ -6828,7 +6876,7 @@
 "date_format(date,'yyyy-MM')": "2021-08",
 "mois": null,
 "vent": 5.655524193548387,
-"rayonnement": 197.97991935483873,
+"rayonnement": 197.9799193548387,
 "n": 248
 },
 {
@@ -6867,7 +6915,7 @@
 "region": "Hauts-de-France",
 "date_format(date,'yyyy-MM')": "2022-01",
 "mois": null,
-"vent": 6.226008064516129,
+"vent": 6.2260080645161295,
 "rayonnement": 40.96431451612903,
 "n": 248
 },
@@ -6956,7 +7004,7 @@
 "date_format(date,'yyyy-MM')": "2022-12",
 "mois": null,
 "vent": 6.754637096774194,
-"rayonnement": 29.835806451612907,
+"rayonnement": 29.835806451612903,
 "n": 248
 },
 {
@@ -6972,7 +7020,7 @@
 "date_format(date,'yyyy-MM')": "2023-02",
 "mois": null,
 "vent": 6.195803571428572,
-"rayonnement": 80.65071428571427,
+"rayonnement": 80.6507142857143,
 "n": 224
 },
 {
@@ -7083,7 +7131,7 @@
 "region": "Hauts-de-France",
 "date_format(date,'yyyy-MM')": "2024-04",
 "mois": null,
-"vent": 7.712791666666667,
+"vent": 7.712791666666666,
 "rayonnement": 173.52983333333336,
 "n": 240
 },
@@ -7211,7 +7259,7 @@
 "region": "Hauts-de-France",
 "date_format(date,'yyyy-MM')": "2025-08",
 "mois": null,
-"vent": 5.2860887096774185,
+"vent": 5.286088709677419,
 "rayonnement": 224.02379032258065,
 "n": 248
 },
@@ -7252,7 +7300,7 @@
 "date_format(date,'yyyy-MM')": "2026-01",
 "mois": null,
 "vent": 7.317903225806451,
-"rayonnement": 39.89403225806452,
+"rayonnement": 39.89403225806451,
 "n": 248
 },
 {
@@ -7276,7 +7324,7 @@
 "date_format(date,'yyyy-MM')": "2026-04",
 "mois": null,
 "vent": 5.698916666666666,
-"rayonnement": 205.9838333333333,
+"rayonnement": 205.98383333333334,
 "n": 240
 },
 {
@@ -7291,8 +7339,8 @@
 "region": "Hauts-de-France",
 "date_format(date,'yyyy-MM')": "2026-06",
 "mois": null,
-"vent": 5.685625,
-"rayonnement": 278.2957916666666,
+"vent": 5.685625000000001,
+"rayonnement": 278.2957916666667,
 "n": 240
 },
 {
@@ -7331,7 +7379,15 @@
 "region": "Hauts-de-France",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 7.08,
+"vent": 6.366041666666666,
+"rayonnement": 50.773833333333336,
+"n": 240
+},
+{
+"region": "Hauts-de-France",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 6.12,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -7467,7 +7523,7 @@
 "region": "Normandie",
 "date_format(date,'yyyy-MM')": "2017-05",
 "mois": null,
-"vent": 5.819879032258064,
+"vent": 5.819879032258065,
 "rayonnement": 228.80032258064517,
 "n": 248
 },
@@ -7548,7 +7604,7 @@
 "date_format(date,'yyyy-MM')": "2018-03",
 "mois": null,
 "vent": 7.9027016129032255,
-"rayonnement": 106.31903225806451,
+"rayonnement": 106.31903225806452,
 "n": 248
 },
 {
@@ -7612,7 +7668,7 @@
 "date_format(date,'yyyy-MM')": "2018-11",
 "mois": null,
 "vent": 7.740291666666667,
-"rayonnement": 58.03595833333334,
+"rayonnement": 58.03595833333333,
 "n": 240
 },
 {
@@ -7731,7 +7787,7 @@
 "region": "Normandie",
 "date_format(date,'yyyy-MM')": "2020-02",
 "mois": null,
-"vent": 11.315129310344826,
+"vent": 11.315129310344828,
 "rayonnement": 69.2790948275862,
 "n": 232
 },
@@ -7796,7 +7852,7 @@
 "date_format(date,'yyyy-MM')": "2020-10",
 "mois": null,
 "vent": 8.515887096774193,
-"rayonnement": 83.96310483870967,
+"rayonnement": 83.96310483870968,
 "n": 248
 },
 {
@@ -7956,7 +8012,7 @@
 "date_format(date,'yyyy-MM')": "2022-06",
 "mois": null,
 "vent": 5.632874999999999,
-"rayonnement": 271.4738333333333,
+"rayonnement": 271.47383333333335,
 "n": 240
 },
 {
@@ -7980,7 +8036,7 @@
 "date_format(date,'yyyy-MM')": "2022-09",
 "mois": null,
 "vent": 5.9625,
-"rayonnement": 150.57608333333332,
+"rayonnement": 150.57608333333334,
 "n": 240
 },
 {
@@ -7995,7 +8051,7 @@
 "region": "Normandie",
 "date_format(date,'yyyy-MM')": "2022-11",
 "mois": null,
-"vent": 9.274791666666665,
+"vent": 9.274791666666667,
 "rayonnement": 53.346,
 "n": 240
 },
@@ -8004,7 +8060,7 @@
 "date_format(date,'yyyy-MM')": "2022-12",
 "mois": null,
 "vent": 7.287701612903225,
-"rayonnement": 32.34423387096775,
+"rayonnement": 32.34423387096774,
 "n": 248
 },
 {
@@ -8115,7 +8171,7 @@
 "region": "Normandie",
 "date_format(date,'yyyy-MM')": "2024-02",
 "mois": null,
-"vent": 8.89875,
+"vent": 8.898750000000001,
 "rayonnement": 59.664698275862065,
 "n": 232
 },
@@ -8204,7 +8260,7 @@
 "date_format(date,'yyyy-MM')": "2025-01",
 "mois": null,
 "vent": 7.092862903225806,
-"rayonnement": 45.09653225806452,
+"rayonnement": 45.096532258064514,
 "n": 248
 },
 {
@@ -8379,8 +8435,16 @@
 "region": "Normandie",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 8.11,
-"rayonnement": 0.01,
+"vent": 7.349625,
+"rayonnement": 53.171875,
+"n": 240
+},
+{
+"region": "Normandie",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 6.96,
+"rayonnement": 0.0,
 "n": 1
 },
 {
@@ -8492,7 +8556,7 @@
 "date_format(date,'yyyy-MM')": "2017-02",
 "mois": null,
 "vent": 5.476651785714286,
-"rayonnement": 93.81973214285715,
+"rayonnement": 93.81973214285713,
 "n": 224
 },
 {
@@ -8524,14 +8588,14 @@
 "date_format(date,'yyyy-MM')": "2017-06",
 "mois": null,
 "vent": 4.615166666666667,
-"rayonnement": 267.704375,
+"rayonnement": 267.70437499999997,
 "n": 240
 },
 {
 "region": "Nouvelle-Aquitaine",
 "date_format(date,'yyyy-MM')": "2017-07",
 "mois": null,
-"vent": 4.276854838709677,
+"vent": 4.276854838709678,
 "rayonnement": 234.29560483870966,
 "n": 248
 },
@@ -8603,7 +8667,7 @@
 "region": "Nouvelle-Aquitaine",
 "date_format(date,'yyyy-MM')": "2018-04",
 "mois": null,
-"vent": 5.204791666666666,
+"vent": 5.204791666666667,
 "rayonnement": 194.63524999999998,
 "n": 240
 },
@@ -8692,7 +8756,7 @@
 "date_format(date,'yyyy-MM')": "2019-03",
 "mois": null,
 "vent": 6.949838709677419,
-"rayonnement": 158.22875000000002,
+"rayonnement": 158.22875,
 "n": 248
 },
 {
@@ -8883,8 +8947,8 @@
 "region": "Nouvelle-Aquitaine",
 "date_format(date,'yyyy-MM')": "2021-03",
 "mois": null,
-"vent": 5.198104838709677,
-"rayonnement": 160.17995967741933,
+"vent": 5.1981048387096775,
+"rayonnement": 160.17995967741936,
 "n": 248
 },
 {
@@ -8980,7 +9044,7 @@
 "date_format(date,'yyyy-MM')": "2022-03",
 "mois": null,
 "vent": 5.813064516129033,
-"rayonnement": 151.66653225806454,
+"rayonnement": 151.6665322580645,
 "n": 248
 },
 {
@@ -9028,7 +9092,7 @@
 "date_format(date,'yyyy-MM')": "2022-09",
 "mois": null,
 "vent": 4.766333333333334,
-"rayonnement": 179.7615416666667,
+"rayonnement": 179.76154166666666,
 "n": 240
 },
 {
@@ -9427,7 +9491,15 @@
 "region": "Nouvelle-Aquitaine",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 4.79,
+"vent": 6.103875,
+"rayonnement": 73.49941666666668,
+"n": 240
+},
+{
+"region": "Nouvelle-Aquitaine",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 4.61,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -9516,7 +9588,7 @@
 "date_format(date,'yyyy-MM')": "2016-11",
 "mois": null,
 "vent": 6.6314166666666665,
-"rayonnement": 73.30645833333332,
+"rayonnement": 73.30645833333334,
 "n": 240
 },
 {
@@ -9595,7 +9667,7 @@
 "region": "Occitanie",
 "date_format(date,'yyyy-MM')": "2017-09",
 "mois": null,
-"vent": 6.000291666666667,
+"vent": 6.0002916666666675,
 "rayonnement": 169.9742916666667,
 "n": 240
 },
@@ -9707,7 +9779,7 @@
 "region": "Occitanie",
 "date_format(date,'yyyy-MM')": "2018-11",
 "mois": null,
-"vent": 5.798208333333334,
+"vent": 5.798208333333333,
 "rayonnement": 73.38916666666667,
 "n": 240
 },
@@ -9716,7 +9788,7 @@
 "date_format(date,'yyyy-MM')": "2018-12",
 "mois": null,
 "vent": 5.842056451612903,
-"rayonnement": 60.014233870967736,
+"rayonnement": 60.01423387096774,
 "n": 248
 },
 {
@@ -9844,7 +9916,7 @@
 "date_format(date,'yyyy-MM')": "2020-04",
 "mois": null,
 "vent": 5.334791666666666,
-"rayonnement": 203.54666666666665,
+"rayonnement": 203.54666666666668,
 "n": 240
 },
 {
@@ -9875,7 +9947,7 @@
 "region": "Occitanie",
 "date_format(date,'yyyy-MM')": "2020-08",
 "mois": null,
-"vent": 5.264677419354839,
+"vent": 5.264677419354838,
 "rayonnement": 249.75008064516132,
 "n": 248
 },
@@ -9924,7 +9996,7 @@
 "date_format(date,'yyyy-MM')": "2021-02",
 "mois": null,
 "vent": 6.550133928571428,
-"rayonnement": 103.37080357142857,
+"rayonnement": 103.37080357142858,
 "n": 224
 },
 {
@@ -10012,7 +10084,7 @@
 "date_format(date,'yyyy-MM')": "2022-01",
 "mois": null,
 "vent": 6.114959677419355,
-"rayonnement": 82.27467741935483,
+"rayonnement": 82.27467741935484,
 "n": 248
 },
 {
@@ -10092,7 +10164,7 @@
 "date_format(date,'yyyy-MM')": "2022-11",
 "mois": null,
 "vent": 6.201,
-"rayonnement": 78.67004166666666,
+"rayonnement": 78.67004166666668,
 "n": 240
 },
 {
@@ -10212,7 +10284,7 @@
 "date_format(date,'yyyy-MM')": "2024-02",
 "mois": null,
 "vent": 6.12426724137931,
-"rayonnement": 100.16650862068965,
+"rayonnement": 100.16650862068964,
 "n": 232
 },
 {
@@ -10283,7 +10355,7 @@
 "region": "Occitanie",
 "date_format(date,'yyyy-MM')": "2024-11",
 "mois": null,
-"vent": 5.822583333333332,
+"vent": 5.822583333333333,
 "rayonnement": 83.55216666666666,
 "n": 240
 },
@@ -10331,7 +10403,7 @@
 "region": "Occitanie",
 "date_format(date,'yyyy-MM')": "2025-05",
 "mois": null,
-"vent": 5.837137096774194,
+"vent": 5.837137096774193,
 "rayonnement": 257.62383064516126,
 "n": 248
 },
@@ -10475,7 +10547,15 @@
 "region": "Occitanie",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 5.01,
+"vent": 5.674291666666666,
+"rayonnement": 77.27625000000002,
+"n": 240
+},
+{
+"region": "Occitanie",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 4.93,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -10684,7 +10764,7 @@
 "date_format(date,'yyyy-MM')": "2018-02",
 "mois": null,
 "vent": 7.674419642857143,
-"rayonnement": 91.63674107142857,
+"rayonnement": 91.63674107142856,
 "n": 224
 },
 {
@@ -11011,7 +11091,7 @@
 "region": "Pays de la Loire",
 "date_format(date,'yyyy-MM')": "2021-07",
 "mois": null,
-"vent": 6.197096774193548,
+"vent": 6.1970967741935485,
 "rayonnement": 250.87391129032258,
 "n": 248
 },
@@ -11019,7 +11099,7 @@
 "region": "Pays de la Loire",
 "date_format(date,'yyyy-MM')": "2021-08",
 "mois": null,
-"vent": 5.85108870967742,
+"vent": 5.851088709677419,
 "rayonnement": 218.41463709677421,
 "n": 248
 },
@@ -11220,7 +11300,7 @@
 "date_format(date,'yyyy-MM')": "2023-09",
 "mois": null,
 "vent": 5.386291666666667,
-"rayonnement": 175.66258333333334,
+"rayonnement": 175.66258333333332,
 "n": 240
 },
 {
@@ -11452,7 +11532,7 @@
 "date_format(date,'yyyy-MM')": "2026-02",
 "mois": null,
 "vent": 8.903839285714286,
-"rayonnement": 73.15486607142857,
+"rayonnement": 73.15486607142859,
 "n": 224
 },
 {
@@ -11460,7 +11540,7 @@
 "date_format(date,'yyyy-MM')": "2026-03",
 "mois": null,
 "vent": 6.236854838709678,
-"rayonnement": 149.40544354838707,
+"rayonnement": 149.4054435483871,
 "n": 248
 },
 {
@@ -11523,7 +11603,15 @@
 "region": "Pays de la Loire",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 7.91,
+"vent": 7.23725,
+"rayonnement": 64.762375,
+"n": 240
+},
+{
+"region": "Pays de la Loire",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 6.12,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -11579,7 +11667,7 @@
 "region": "Provence-Alpes-Côte d'Azur",
 "date_format(date,'yyyy-MM')": "2016-07",
 "mois": null,
-"vent": 4.397741935483871,
+"vent": 4.397741935483872,
 "rayonnement": 304.25770161290325,
 "n": 248
 },
@@ -11780,7 +11868,7 @@
 "date_format(date,'yyyy-MM')": "2018-08",
 "mois": null,
 "vent": 4.285034722222223,
-"rayonnement": 259.1909375,
+"rayonnement": 259.19093749999996,
 "n": 288
 },
 {
@@ -11852,7 +11940,7 @@
 "date_format(date,'yyyy-MM')": "2019-05",
 "mois": null,
 "vent": 6.28258064516129,
-"rayonnement": 265.610685483871,
+"rayonnement": 265.61068548387095,
 "n": 248
 },
 {
@@ -11868,7 +11956,7 @@
 "date_format(date,'yyyy-MM')": "2019-07",
 "mois": null,
 "vent": 4.582217741935485,
-"rayonnement": 306.38625,
+"rayonnement": 306.38624999999996,
 "n": 248
 },
 {
@@ -11939,7 +12027,7 @@
 "region": "Provence-Alpes-Côte d'Azur",
 "date_format(date,'yyyy-MM')": "2020-04",
 "mois": null,
-"vent": 5.021458333333333,
+"vent": 5.0214583333333325,
 "rayonnement": 228.51441666666668,
 "n": 240
 },
@@ -12035,7 +12123,7 @@
 "region": "Provence-Alpes-Côte d'Azur",
 "date_format(date,'yyyy-MM')": "2021-04",
 "mois": null,
-"vent": 5.981791666666666,
+"vent": 5.981791666666667,
 "rayonnement": 223.05158333333333,
 "n": 240
 },
@@ -12107,7 +12195,7 @@
 "region": "Provence-Alpes-Côte d'Azur",
 "date_format(date,'yyyy-MM')": "2022-01",
 "mois": null,
-"vent": 5.442177419354838,
+"vent": 5.442177419354839,
 "rayonnement": 93.50084677419355,
 "n": 248
 },
@@ -12268,7 +12356,7 @@
 "date_format(date,'yyyy-MM')": "2023-09",
 "mois": null,
 "vent": 4.572916666666667,
-"rayonnement": 210.56258333333332,
+"rayonnement": 210.56258333333335,
 "n": 240
 },
 {
@@ -12284,7 +12372,7 @@
 "date_format(date,'yyyy-MM')": "2023-11",
 "mois": null,
 "vent": 7.539000000000001,
-"rayonnement": 90.71037500000001,
+"rayonnement": 90.71037499999998,
 "n": 240
 },
 {
@@ -12339,7 +12427,7 @@
 "region": "Provence-Alpes-Côte d'Azur",
 "date_format(date,'yyyy-MM')": "2024-06",
 "mois": null,
-"vent": 5.719125,
+"vent": 5.719125000000001,
 "rayonnement": 298.26337500000005,
 "n": 240
 },
@@ -12459,7 +12547,7 @@
 "region": "Provence-Alpes-Côte d'Azur",
 "date_format(date,'yyyy-MM')": "2025-09",
 "mois": null,
-"vent": 5.108666666666666,
+"vent": 5.108666666666667,
 "rayonnement": 203.58120833333334,
 "n": 240
 },
@@ -12468,7 +12556,7 @@
 "date_format(date,'yyyy-MM')": "2025-10",
 "mois": null,
 "vent": 4.960403225806452,
-"rayonnement": 137.2291935483871,
+"rayonnement": 137.22919354838712,
 "n": 248
 },
 {
@@ -12540,7 +12628,7 @@
 "date_format(date,'yyyy-MM')": "2026-07",
 "mois": null,
 "vent": 4.356895161290322,
-"rayonnement": 321.79616935483875,
+"rayonnement": 321.7961693548387,
 "n": 248
 },
 {
@@ -12571,7 +12659,15 @@
 "region": "Provence-Alpes-Côte d'Azur",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 4.55,
+"vent": 7.015083333333333,
+"rayonnement": 76.16566666666668,
+"n": 240
+},
+{
+"region": "Provence-Alpes-Côte d'Azur",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 4.92,
 "rayonnement": 0.0,
 "n": 1
 },
@@ -12652,7 +12748,7 @@
 "date_format(date,'yyyy-MM')": "2016-10",
 "mois": null,
 "vent": 5.004072580645161,
-"rayonnement": 101.12649193548387,
+"rayonnement": 101.12649193548388,
 "n": 248
 },
 {
@@ -12676,7 +12772,7 @@
 "date_format(date,'yyyy-MM')": "2017-01",
 "mois": null,
 "vent": 6.122943548387097,
-"rayonnement": 45.09322580645161,
+"rayonnement": 45.093225806451606,
 "n": 248
 },
 {
@@ -12700,14 +12796,14 @@
 "date_format(date,'yyyy-MM')": "2017-04",
 "mois": null,
 "vent": 5.020124999999999,
-"rayonnement": 198.2558333333333,
+"rayonnement": 198.25583333333333,
 "n": 240
 },
 {
 "region": "Île-de-France",
 "date_format(date,'yyyy-MM')": "2017-05",
 "mois": null,
-"vent": 5.265645161290322,
+"vent": 5.2656451612903235,
 "rayonnement": 231.1003629032258,
 "n": 248
 },
@@ -12907,7 +13003,7 @@
 "region": "Île-de-France",
 "date_format(date,'yyyy-MM')": "2019-06",
 "mois": null,
-"vent": 5.3595,
+"vent": 5.359500000000001,
 "rayonnement": 252.73325000000003,
 "n": 240
 },
@@ -12932,7 +13028,7 @@
 "date_format(date,'yyyy-MM')": "2019-09",
 "mois": null,
 "vent": 5.851041666666666,
-"rayonnement": 160.07820833333335,
+"rayonnement": 160.07820833333332,
 "n": 240
 },
 {
@@ -13068,7 +13164,7 @@
 "date_format(date,'yyyy-MM')": "2021-02",
 "mois": null,
 "vent": 6.873571428571429,
-"rayonnement": 83.63160714285713,
+"rayonnement": 83.63160714285716,
 "n": 224
 },
 {
@@ -13076,7 +13172,7 @@
 "date_format(date,'yyyy-MM')": "2021-03",
 "mois": null,
 "vent": 6.707661290322581,
-"rayonnement": 140.03278225806451,
+"rayonnement": 140.03278225806454,
 "n": 248
 },
 {
@@ -13092,7 +13188,7 @@
 "date_format(date,'yyyy-MM')": "2021-05",
 "mois": null,
 "vent": 7.01008064516129,
-"rayonnement": 215.98673387096775,
+"rayonnement": 215.98673387096773,
 "n": 248
 },
 {
@@ -13172,7 +13268,7 @@
 "date_format(date,'yyyy-MM')": "2022-03",
 "mois": null,
 "vent": 5.744354838709677,
-"rayonnement": 149.5585080645161,
+"rayonnement": 149.55850806451613,
 "n": 248
 },
 {
@@ -13196,7 +13292,7 @@
 "date_format(date,'yyyy-MM')": "2022-06",
 "mois": null,
 "vent": 4.766625,
-"rayonnement": 267.3775416666667,
+"rayonnement": 267.3775416666666,
 "n": 240
 },
 {
@@ -13228,7 +13324,7 @@
 "date_format(date,'yyyy-MM')": "2022-10",
 "mois": null,
 "vent": 5.864193548387097,
-"rayonnement": 104.32233870967742,
+"rayonnement": 104.32233870967741,
 "n": 248
 },
 {
@@ -13268,7 +13364,7 @@
 "date_format(date,'yyyy-MM')": "2023-03",
 "mois": null,
 "vent": 7.651854838709678,
-"rayonnement": 114.00709677419356,
+"rayonnement": 114.00709677419354,
 "n": 248
 },
 {
@@ -13587,7 +13683,7 @@
 "region": "Île-de-France",
 "date_format(date,'yyyy-MM')": "2026-07",
 "mois": null,
-"vent": 4.49641129032258,
+"vent": 4.496411290322581,
 "rayonnement": 295.8121370967742,
 "n": 248
 },
@@ -13619,7 +13715,15 @@
 "region": "Île-de-France",
 "date_format(date,'yyyy-MM')": "2026-11",
 "mois": null,
-"vent": 6.36,
+"vent": 5.6797916666666675,
+"rayonnement": 51.548,
+"n": 240
+},
+{
+"region": "Île-de-France",
+"date_format(date,'yyyy-MM')": "2026-12",
+"mois": null,
+"vent": 4.64,
 "rayonnement": 0.0,
 "n": 1
 }
