@@ -109808,6 +109808,27 @@
 ],
 "v":1
 },
+"EDF-05470_EDF_H_00136346":{
+"eic":"17W100P100P00796",
+"end":"2026-12-04T01:35:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":202,
+"name":"REVIN 4",
+"pub":"2026-12-04T01:36:49Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-03T23:45:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-03T23:45:00Z",
+"2026-12-04T01:35:00Z",
+202
+]
+],
+"v":2
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
@@ -167796,7 +167817,7 @@
 "kind":"PLANNED",
 "mw":427,
 "name":"BLENOD 5",
-"pub":"2026-12-02T11:22:13Z",
+"pub":"2026-12-03T23:10:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Essais de requalification, avec variations de puissance\n--------\nCheck tests, with load variations.",
 "start":"2026-12-02T09:00:00Z",
@@ -167805,10 +167826,10 @@
 [
 "2026-12-02T09:00:00Z",
 "2026-12-09T08:00:00Z",
-427
+2
 ]
 ],
-"v":4
+"v":5
 },
 "EDF-05470_EDF_T_00346139":{
 "eic":"17W100P100P0174C",
