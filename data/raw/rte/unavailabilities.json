@@ -167497,12 +167497,12 @@
 },
 "EDF-05470_EDF_T_00344976":{
 "eic":"17W100P100P0118M",
-"end":"2026-12-05T00:30:00Z",
+"end":"2026-12-05T03:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 3",
-"pub":"2026-12-04T11:27:48Z",
+"pub":"2026-12-05T00:42:50Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-11-27T11:30:00Z",
@@ -167510,11 +167510,11 @@
 "steps":[
 [
 "2026-11-27T11:30:00Z",
-"2026-12-05T00:30:00Z",
+"2026-12-05T03:30:00Z",
 915
 ]
 ],
-"v":8
+"v":10
 },
 "EDF-05470_EDF_T_00345045":{
 "eic":"17W100P100P0141R",
@@ -167812,24 +167812,24 @@
 },
 "EDF-05470_EDF_T_00345957":{
 "eic":"17W100P100P0118M",
-"end":"2026-12-05T05:30:00Z",
+"end":"2026-12-05T08:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 3",
-"pub":"2026-12-04T11:30:49Z",
+"pub":"2026-12-05T00:43:50Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
-"start":"2026-12-05T00:30:00Z",
+"start":"2026-12-05T03:30:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-05T00:30:00Z",
-"2026-12-05T05:30:00Z",
+"2026-12-05T03:30:00Z",
+"2026-12-05T08:30:00Z",
 10
 ]
 ],
-"v":3
+"v":5
 },
 "EDF-05470_EDF_T_00346081":{
 "eic":"17W100P100P0148D",
@@ -167901,7 +167901,7 @@
 "kind":"PLANNED",
 "mw":427,
 "name":"BLENOD 5",
-"pub":"2026-12-03T23:10:49Z",
+"pub":"2026-12-04T23:01:48Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Essais de requalification, avec variations de puissance\n--------\nCheck tests, with load variations.",
 "start":"2026-12-02T09:00:00Z",
@@ -167910,10 +167910,10 @@
 [
 "2026-12-02T09:00:00Z",
 "2026-12-09T08:00:00Z",
-2
+-7
 ]
 ],
-"v":5
+"v":7
 },
 "EDF-05470_EDF_T_00346139":{
 "eic":"17W100P100P0174C",
@@ -168064,12 +168064,12 @@
 },
 "EDF-05470_EDF_T_00346400":{
 "eic":"17W100P100P0152M",
-"end":"2026-12-07T13:00:00Z",
+"end":"2026-12-08T06:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"TRICASTIN 3",
-"pub":"2026-12-04T15:52:49Z",
+"pub":"2026-12-04T23:53:51Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 801 MW\n--------\nUnit is currently ramping up by steps\nNext step : 801 MW.",
 "start":"2026-12-03T09:41:00Z",
@@ -168077,11 +168077,11 @@
 "steps":[
 [
 "2026-12-03T09:41:00Z",
-"2026-12-07T13:00:00Z",
+"2026-12-08T06:30:00Z",
 527
 ]
 ],
-"v":8
+"v":9
 },
 "EDF-05470_EDF_T_00346438":{
 "eic":"17W100P100P0138G",
@@ -168520,6 +168520,27 @@
 "2026-12-04T18:43:00Z",
 "2026-12-04T23:00:00Z",
 85
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00346878":{
+"eic":"17W100P100P0037M",
+"end":"2026-12-04T23:00:00Z",
+"fuel":"FOSSIL_GAS",
+"kind":"PLANNED",
+"mw":203,
+"name":"GENNEVILLIERS 1",
+"pub":"2026-12-04T20:35:49Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Limitation à deux cycles de démarrage/arrêt par jour.\n--------\nTwo daily starts/stops cycles limitation.",
+"start":"2026-12-04T20:34:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-04T20:34:00Z",
+"2026-12-04T23:00:00Z",
+203
 ]
 ],
 "v":1
