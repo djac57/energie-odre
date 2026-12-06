@@ -168568,24 +168568,24 @@
 },
 "EDF-05470_EDF_T_00347120":{
 "eic":"17W100P100P0152M",
-"end":"2026-12-06T19:10:00Z",
+"end":"2026-12-05T20:15:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":915,
 "name":"TRICASTIN 3",
-"pub":"2026-12-05T19:10:50Z",
+"pub":"2026-12-05T20:17:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.\nUne nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.\n--------\nThe duration of the unavailability is a pre-",
 "start":"2026-12-05T19:10:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-05T19:10:00Z",
-"2026-12-06T19:10:00Z",
+"2026-12-05T20:15:00Z",
 505
 ]
 ],
-"v":1
+"v":2
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
