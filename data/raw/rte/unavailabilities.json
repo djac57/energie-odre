@@ -109913,6 +109913,27 @@
 ],
 "v":1
 },
+"EDF-05470_EDF_H_00136378":{
+"eic":"17W100P100P0309F",
+"end":"2026-12-06T12:31:00Z",
+"fuel":"HYDRO_RUN_OF_RIVER_AND_POUNDAGE",
+"kind":"UNPLANNED",
+"mw":150,
+"name":"SAUSSAZ",
+"pub":"2026-12-06T12:44:50Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-06T11:24:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-06T11:24:00Z",
+"2026-12-06T12:31:00Z",
+150
+]
+],
+"v":2
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
@@ -168069,19 +168090,19 @@
 "kind":"PLANNED",
 "mw":915,
 "name":"TRICASTIN 3",
-"pub":"2026-12-06T06:56:52Z",
+"pub":"2026-12-06T13:19:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Remontée par paliers en cours\nProchain palier : 801 MW\n--------\nUnit is currently ramping up by steps\nNext step : 801 MW.",
+"remarks":"Remontée par paliers en cours\nProchain palier : PMD\n--------\nUnit is currently ramping up by steps\nNext step : PMD",
 "start":"2026-12-03T09:41:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-03T09:41:00Z",
 "2026-12-08T02:30:00Z",
-265
+114
 ]
 ],
-"v":12
+"v":13
 },
 "EDF-05470_EDF_T_00346438":{
 "eic":"17W100P100P0138G",
