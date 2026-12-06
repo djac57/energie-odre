@@ -109934,6 +109934,27 @@
 ],
 "v":2
 },
+"EDF-05470_EDF_H_00136380":{
+"eic":"17W100P100P00788",
+"end":"2026-12-06T17:50:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":202,
+"name":"REVIN 3",
+"pub":"2026-12-06T17:51:51Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-06T16:46:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-06T16:46:00Z",
+"2026-12-06T17:50:00Z",
+202
+]
+],
+"v":2
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
@@ -168316,24 +168337,24 @@
 },
 "EDF-05470_EDF_T_00346782":{
 "eic":"17W100P100P0147F",
-"end":"2026-12-06T16:00:00Z",
+"end":"2026-12-06T15:14:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"ST LAURENT 1",
-"pub":"2026-12-04T07:35:50Z",
+"pub":"2026-12-06T15:15:49Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-06T14:00:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-06T14:00:00Z",
-"2026-12-06T16:00:00Z",
+"2026-12-06T15:14:00Z",
 115
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00346826":{
 "eic":"17W100P100P0037M",
