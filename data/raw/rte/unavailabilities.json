@@ -168106,12 +168106,12 @@
 },
 "EDF-05470_EDF_T_00346400":{
 "eic":"17W100P100P0152M",
-"end":"2026-12-08T02:30:00Z",
+"end":"2026-12-07T18:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"TRICASTIN 3",
-"pub":"2026-12-06T13:19:49Z",
+"pub":"2026-12-06T23:53:51Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : PMD\n--------\nUnit is currently ramping up by steps\nNext step : PMD",
 "start":"2026-12-03T09:41:00Z",
@@ -168119,11 +168119,11 @@
 "steps":[
 [
 "2026-12-03T09:41:00Z",
-"2026-12-08T02:30:00Z",
+"2026-12-07T18:00:00Z",
 114
 ]
 ],
-"v":13
+"v":14
 },
 "EDF-05470_EDF_T_00346438":{
 "eic":"17W100P100P0138G",
