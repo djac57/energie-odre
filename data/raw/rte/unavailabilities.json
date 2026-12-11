@@ -169345,24 +169345,24 @@
 },
 "EDF-05470_EDF_T_00347850":{
 "eic":"17W100P100P0152M",
-"end":"2026-12-11T21:00:00Z",
+"end":"2026-12-11T23:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"TRICASTIN 3",
-"pub":"2026-12-10T08:25:49Z",
+"pub":"2026-12-11T01:59:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Essai programmé.\n--------\nPlanned test.",
-"start":"2026-12-11T20:30:00Z",
+"start":"2026-12-11T22:30:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-11T20:30:00Z",
-"2026-12-11T21:00:00Z",
+"2026-12-11T22:30:00Z",
+"2026-12-11T23:00:00Z",
 565
 ]
 ],
-"v":2
+"v":3
 },
 "EDF-05470_EDF_T_00347923":{
 "eic":"17W100P100P0093C",
