@@ -24991,12 +24991,12 @@
 },
 "EC-EDF-05470-EDF-T-00099859":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-13T12:00:00Z",
+"end":"2026-12-13T19:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-12T09:18:48Z",
+"pub":"2026-12-13T16:46:50Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance.\nLa remontée durera au moins 48h.\nPremier palier à atteindre : 180 MW.\n--------\nAfter its restart, the plant will gradually return by various load threshold to full power.\nThe ramp-up period will ta",
 "start":"2026-10-23T22:30:00Z",
@@ -25004,11 +25004,11 @@
 "steps":[
 [
 "2026-10-23T22:30:00Z",
-"2026-12-13T12:00:00Z",
+"2026-12-13T19:00:00Z",
 910
 ]
 ],
-"v":13
+"v":16
 },
 "EC-EDF-05470-EDF-T-00099866":{
 "eic":"17W100P100P0148D",
@@ -110459,6 +110459,48 @@
 ],
 "v":1
 },
+"EDF-05470_EDF_H_00136553":{
+"eic":"17W100P100P0077A",
+"end":"2026-12-13T08:17:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":202,
+"name":"REVIN 2",
+"pub":"2026-12-13T08:22:12Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-13T06:50:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-13T06:50:00Z",
+"2026-12-13T08:17:00Z",
+202
+]
+],
+"v":2
+},
+"EDF-05470_EDF_H_00136556":{
+"eic":"17W100P100P0073I",
+"end":"2026-12-13T10:07:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":227,
+"name":"MONTEZIC 3",
+"pub":"2026-12-13T10:08:49Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-13T07:30:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-13T07:30:00Z",
+"2026-12-13T10:07:00Z",
+227
+]
+],
+"v":2
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
@@ -169030,12 +169072,12 @@
 },
 "EDF-05470_EDF_T_00346868":{
 "eic":"17W100P100P0109N",
-"end":"2026-12-14T23:00:00Z",
+"end":"2026-12-15T01:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":905,
 "name":"CHINON 4",
-"pub":"2026-12-12T06:44:51Z",
+"pub":"2026-12-13T07:11:48Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-09T23:00:00Z",
@@ -169043,11 +169085,11 @@
 "steps":[
 [
 "2026-12-09T23:00:00Z",
-"2026-12-14T23:00:00Z",
+"2026-12-15T01:00:00Z",
 490
 ]
 ],
-"v":8
+"v":9
 },
 "EDF-05470_EDF_T_00346876":{
 "eic":"17W100P100P02594",
@@ -169392,7 +169434,7 @@
 "kind":"PLANNED",
 "mw":915,
 "name":"TRICASTIN 3",
-"pub":"2026-12-11T11:39:50Z",
+"pub":"2026-12-13T07:08:12Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Essai programmé.\n--------\nPlanned test.",
 "start":"2026-12-14T22:30:00Z",
@@ -169404,7 +169446,7 @@
 565
 ]
 ],
-"v":4
+"v":6
 },
 "EDF-05470_EDF_T_00347923":{
 "eic":"17W100P100P0093C",
@@ -169618,24 +169660,24 @@
 },
 "EDF-05470_EDF_T_00348318":{
 "eic":"17W100P100P0148D",
-"end":"2026-12-13T17:00:00Z",
+"end":"2026-12-13T23:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"ST LAURENT 2",
-"pub":"2026-12-11T07:10:49Z",
+"pub":"2026-12-13T17:01:51Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
-"start":"2026-12-13T15:00:00Z",
+"start":"2026-12-13T21:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-13T15:00:00Z",
-"2026-12-13T17:00:00Z",
+"2026-12-13T21:00:00Z",
+"2026-12-13T23:00:00Z",
 115
 ]
 ],
-"v":1
+"v":3
 },
 "EDF-05470_EDF_T_00348345":{
 "eic":"17W100P100P0153K",
@@ -169759,6 +169801,90 @@
 "2026-12-12T07:00:00Z",
 "2026-12-12T08:00:00Z",
 100
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00348839":{
+"eic":"17W100P100P0106T",
+"end":"2026-12-13T10:10:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":905,
+"name":"CHINON 1",
+"pub":"2026-12-13T10:12:49Z",
+"reason":"FAILURE",
+"remarks":"",
+"start":"2026-12-13T09:45:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-13T09:45:00Z",
+"2026-12-13T10:10:00Z",
+310
+]
+],
+"v":2
+},
+"EDF-05470_EDF_T_00348852":{
+"eic":"17W100P100P0105V",
+"end":"2026-12-14T18:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":1300,
+"name":"CATTENOM 4",
+"pub":"2026-12-13T11:20:49Z",
+"reason":"FAILURE",
+"remarks":"",
+"start":"2026-12-13T11:15:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-13T11:15:00Z",
+"2026-12-14T18:00:00Z",
+105
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00348863":{
+"eic":"17W100P100P0130W",
+"end":"2026-12-16T11:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":910,
+"name":"GRAVELINES 1",
+"pub":"2026-12-13T19:00:50Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Remontée par paliers en cours\nProchain palier : 180 MW\n--------\nUnit is currently ramping up by steps\nNext step : 180 MW.",
+"start":"2026-12-13T19:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-13T19:00:00Z",
+"2026-12-16T11:00:00Z",
+900
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00348871":{
+"eic":"17W100P100P0018Q",
+"end":"2026-12-18T16:00:00Z",
+"fuel":"FOSSIL_HARD_COAL",
+"kind":"PLANNED",
+"mw":580,
+"name":"CORDEMAIS 5",
+"pub":"2026-12-13T15:34:48Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"imposée sur le réseau 14/12/2026 18h au 18/12/2026 17h\n--------- \nImposed on the network from 2026/12/14 at 6 pm to 2026/12/18 at 5 pm",
+"start":"2026-12-14T17:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-14T17:00:00Z",
+"2026-12-18T16:00:00Z",
+40
 ]
 ],
 "v":1
