@@ -169933,12 +169933,12 @@
 },
 "EDF-05470_EDF_T_00348863":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-17T03:00:00Z",
+"end":"2026-12-17T07:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-14T16:33:50Z",
+"pub":"2026-12-15T06:07:49Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 774 MW\n--------\nUnit is currently ramping up by steps\nNext step : 774 MW.",
 "start":"2026-12-13T19:00:00Z",
@@ -169946,11 +169946,11 @@
 "steps":[
 [
 "2026-12-13T19:00:00Z",
-"2026-12-17T03:00:00Z",
-535
+"2026-12-17T07:00:00Z",
+540
 ]
 ],
-"v":5
+"v":6
 },
 "EDF-05470_EDF_T_00348871":{
 "eic":"17W100P100P0018Q",
@@ -169975,12 +169975,12 @@
 },
 "EDF-05470_EDF_T_00348904":{
 "eic":"17W100P100P0119K",
-"end":"2026-12-15T17:00:00Z",
+"end":"2026-12-16T01:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":915,
 "name":"CRUAS 4",
-"pub":"2026-12-14T15:08:40Z",
+"pub":"2026-12-15T00:26:50Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Grève\nArrêt susceptible de se prolonger.\n--------\nStrike\nStoppage is likely to continue.",
 "start":"2026-12-13T22:12:00Z",
@@ -169988,11 +169988,11 @@
 "steps":[
 [
 "2026-12-13T22:12:00Z",
-"2026-12-15T17:00:00Z",
+"2026-12-16T01:00:00Z",
 915
 ]
 ],
-"v":3
+"v":4
 },
 "EDF-05470_EDF_T_00348959":{
 "eic":"17W100P100P0143N",
@@ -170080,12 +170080,12 @@
 },
 "EDF-05470_EDF_T_00349135":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-15T09:00:00Z",
+"end":"2026-12-15T13:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-14T16:32:49Z",
+"pub":"2026-12-15T06:05:52Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-14T16:31:00Z",
@@ -170093,20 +170093,20 @@
 "steps":[
 [
 "2026-12-14T16:31:00Z",
-"2026-12-15T09:00:00Z",
-535
+"2026-12-15T13:00:00Z",
+540
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00349144":{
 "eic":"17W100P100P0108P",
-"end":"2026-12-15T18:42:00Z",
+"end":"2026-12-17T23:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":905,
 "name":"CHINON 3",
-"pub":"2026-12-14T19:30:48Z",
+"pub":"2026-12-15T06:54:49Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-14T18:42:00Z",
@@ -170114,11 +170114,11 @@
 "steps":[
 [
 "2026-12-14T18:42:00Z",
-"2026-12-15T18:42:00Z",
-655
+"2026-12-17T23:00:00Z",
+665
 ]
 ],
-"v":2
+"v":4
 },
 "EDF-05470_EDF_T_00349154":{
 "eic":"17W100P100P0018Q",
