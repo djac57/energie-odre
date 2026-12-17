@@ -171256,12 +171256,12 @@
 },
 "EDF-05470_EDF_T_00348863":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-19T16:00:00Z",
+"end":"2026-12-20T01:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-17T16:52:22Z",
+"pub":"2026-12-17T21:08:24Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 774 MW\n--------\nUnit is currently ramping up by steps\nNext step : 774 MW.",
 "start":"2026-12-13T19:00:00Z",
@@ -171269,11 +171269,11 @@
 "steps":[
 [
 "2026-12-13T19:00:00Z",
-"2026-12-19T16:00:00Z",
+"2026-12-20T01:00:00Z",
 574
 ]
 ],
-"v":18
+"v":19
 },
 "EDF-05470_EDF_T_00348871":{
 "eic":"17W100P100P0018Q",
@@ -171361,12 +171361,12 @@
 },
 "EDF-05470_EDF_T_00349135":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-17T22:00:00Z",
+"end":"2026-12-18T07:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-17T16:48:59Z",
+"pub":"2026-12-17T21:07:01Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-14T16:31:00Z",
@@ -171374,11 +171374,11 @@
 "steps":[
 [
 "2026-12-14T16:31:00Z",
-"2026-12-17T22:00:00Z",
+"2026-12-18T07:00:00Z",
 574
 ]
 ],
-"v":14
+"v":15
 },
 "EDF-05470_EDF_T_00349144":{
 "eic":"17W100P100P0108P",
@@ -172282,6 +172282,27 @@
 ]
 ],
 "v":2
+},
+"EDF-05470_EDF_T_00349923":{
+"eic":"17W100P100P0119K",
+"end":"2026-12-17T23:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":915,
+"name":"CRUAS 4",
+"pub":"2026-12-17T20:03:00Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"La remontée peut prendre plusieurs heures en fonction de l'évolution de paramètres techniques\n--------\nThe ramp-up period may take several hours according to technical issues monitoring.",
+"start":"2026-12-17T17:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-17T17:00:00Z",
+"2026-12-17T23:00:00Z",
+315
+]
+],
+"v":3
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
