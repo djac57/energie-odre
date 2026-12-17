@@ -110314,24 +110314,24 @@
 },
 "EDF-05470_EDF_H_00136472":{
 "eic":"17W100P100P0051S",
-"end":"2026-12-17T12:00:00Z",
+"end":"2026-12-17T10:45:00Z",
 "fuel":"HYDRO_WATER_RESERVOIR",
 "kind":"PLANNED",
 "mw":146,
 "name":"AIGLE 6",
-"pub":"2026-12-09T15:05:49Z",
+"pub":"2026-12-17T11:20:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Des variations de puissance pour essais sont possibles --- Power variations are expected due to tests",
 "start":"2026-12-17T09:00:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-17T09:00:00Z",
-"2026-12-17T12:00:00Z",
+"2026-12-17T10:45:00Z",
 146
 ]
 ],
-"v":2
+"v":3
 },
 "EDF-05470_EDF_H_00136475":{
 "eic":"17W100P100P02853",
@@ -171282,7 +171282,7 @@
 "kind":"UNPLANNED",
 "mw":915,
 "name":"CRUAS 4",
-"pub":"2026-12-17T10:26:00Z",
+"pub":"2026-12-17T11:57:01Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Grève\nArrêt susceptible de se prolonger.\n--------\nStrike\nStoppage is likely to continue.",
 "start":"2026-12-13T22:12:00Z",
@@ -171294,7 +171294,7 @@
 915
 ]
 ],
-"v":10
+"v":12
 },
 "EDF-05470_EDF_T_00348959":{
 "eic":"17W100P100P0143N",
