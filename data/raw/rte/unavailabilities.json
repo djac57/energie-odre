@@ -170626,12 +170626,12 @@
 },
 "EDF-05470_EDF_T_00348863":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-18T19:00:00Z",
+"end":"2026-12-19T05:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-16T18:37:51Z",
+"pub":"2026-12-16T23:21:03Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 774 MW\n--------\nUnit is currently ramping up by steps\nNext step : 774 MW.",
 "start":"2026-12-13T19:00:00Z",
@@ -170639,11 +170639,11 @@
 "steps":[
 [
 "2026-12-13T19:00:00Z",
-"2026-12-18T19:00:00Z",
+"2026-12-19T05:00:00Z",
 574
 ]
 ],
-"v":15
+"v":16
 },
 "EDF-05470_EDF_T_00348871":{
 "eic":"17W100P100P0018Q",
@@ -170731,12 +170731,12 @@
 },
 "EDF-05470_EDF_T_00349135":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-17T01:00:00Z",
+"end":"2026-12-17T11:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-16T18:36:49Z",
+"pub":"2026-12-16T23:19:58Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-14T16:31:00Z",
@@ -170744,11 +170744,11 @@
 "steps":[
 [
 "2026-12-14T16:31:00Z",
-"2026-12-17T01:00:00Z",
+"2026-12-17T11:00:00Z",
 574
 ]
 ],
-"v":11
+"v":12
 },
 "EDF-05470_EDF_T_00349144":{
 "eic":"17W100P100P0108P",
