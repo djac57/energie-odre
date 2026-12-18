@@ -111929,6 +111929,48 @@
 ],
 "v":1
 },
+"EDF-05470_EDF_H_00136740":{
+"eic":"17W100P100P0059C",
+"end":"2026-12-18T11:59:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":152,
+"name":"GRAND MAISON 1",
+"pub":"2026-12-18T06:09:59Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-18T05:40:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-18T05:40:00Z",
+"2026-12-18T11:59:00Z",
+152
+]
+],
+"v":1
+},
+"EDF-05470_EDF_H_00136742":{
+"eic":"17W100P100P0074G",
+"end":"2026-12-18T12:52:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":227,
+"name":"MONTEZIC 4",
+"pub":"2026-12-18T06:56:00Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-18T06:52:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-18T06:52:00Z",
+"2026-12-18T12:52:00Z",
+227
+]
+],
+"v":1
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
@@ -171256,12 +171298,12 @@
 },
 "EDF-05470_EDF_T_00348863":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-20T01:00:00Z",
+"end":"2026-12-19T22:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-17T21:08:24Z",
+"pub":"2026-12-18T03:55:01Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\nProchain palier : 774 MW\n--------\nUnit is currently ramping up by steps\nNext step : 774 MW.",
 "start":"2026-12-13T19:00:00Z",
@@ -171269,11 +171311,11 @@
 "steps":[
 [
 "2026-12-13T19:00:00Z",
-"2026-12-20T01:00:00Z",
+"2026-12-19T22:00:00Z",
 574
 ]
 ],
-"v":19
+"v":20
 },
 "EDF-05470_EDF_T_00348871":{
 "eic":"17W100P100P0018Q",
@@ -171361,12 +171403,12 @@
 },
 "EDF-05470_EDF_T_00349135":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-18T07:00:00Z",
+"end":"2026-12-18T04:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-17T21:07:01Z",
+"pub":"2026-12-18T03:53:59Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-14T16:31:00Z",
@@ -171374,11 +171416,11 @@
 "steps":[
 [
 "2026-12-14T16:31:00Z",
-"2026-12-18T07:00:00Z",
+"2026-12-18T04:00:00Z",
 574
 ]
 ],
-"v":15
+"v":16
 },
 "EDF-05470_EDF_T_00349144":{
 "eic":"17W100P100P0108P",
@@ -172285,21 +172327,42 @@
 },
 "EDF-05470_EDF_T_00349944":{
 "eic":"17W100P100P0118M",
-"end":"2026-12-19T00:15:00Z",
+"end":"2026-12-19T00:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 3",
-"pub":"2026-12-17T23:13:59Z",
+"pub":"2026-12-18T02:02:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.\nUne nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.\n--------\nThe duration of the unavailability is a pre-",
+"remarks":"Indisponibilité fortuite\n--------\nForced unavailability.",
 "start":"2026-12-18T00:15:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-18T00:15:00Z",
-"2026-12-19T00:15:00Z",
+"2026-12-19T00:00:00Z",
 915
+]
+],
+"v":2
+},
+"EDF-05470_EDF_T_00350007":{
+"eic":"17W100P100P0091G",
+"end":"2026-12-19T03:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":1310,
+"name":"BELLEVILLE 2",
+"pub":"2026-12-18T06:55:59Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"",
+"start":"2026-12-18T08:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-18T08:00:00Z",
+"2026-12-19T03:00:00Z",
+1310
 ]
 ],
 "v":1
