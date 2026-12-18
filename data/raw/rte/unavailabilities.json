@@ -172031,27 +172031,6 @@
 ],
 "v":1
 },
-"EDF-05470_EDF_T_00349473":{
-"eic":"17W100P100P0122V",
-"end":"2026-12-18T01:00:00Z",
-"fuel":"NUCLEAR",
-"kind":"PLANNED",
-"mw":890,
-"name":"DAMPIERRE 3",
-"pub":"2026-12-16T06:53:50Z",
-"reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Essai programmé.\n--------\nPlanned test.",
-"start":"2026-12-18T00:30:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2026-12-18T00:30:00Z",
-"2026-12-18T01:00:00Z",
-484
-]
-],
-"v":1
-},
 "EDF-05470_EDF_T_00349617":{
 "eic":"17W100P100P0114U",
 "end":"2027-07-03T22:00:00Z",
@@ -172285,12 +172264,12 @@
 },
 "EDF-05470_EDF_T_00349923":{
 "eic":"17W100P100P0119K",
-"end":"2026-12-17T23:00:00Z",
+"end":"2026-12-18T00:15:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 4",
-"pub":"2026-12-17T20:03:00Z",
+"pub":"2026-12-17T22:25:02Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"La remontée peut prendre plusieurs heures en fonction de l'évolution de paramètres techniques\n--------\nThe ramp-up period may take several hours according to technical issues monitoring.",
 "start":"2026-12-17T17:00:00Z",
@@ -172298,11 +172277,32 @@
 "steps":[
 [
 "2026-12-17T17:00:00Z",
-"2026-12-17T23:00:00Z",
-315
+"2026-12-18T00:15:00Z",
+165
 ]
 ],
-"v":3
+"v":5
+},
+"EDF-05470_EDF_T_00349944":{
+"eic":"17W100P100P0118M",
+"end":"2026-12-19T00:15:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":915,
+"name":"CRUAS 3",
+"pub":"2026-12-17T23:13:59Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.\nUne nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.\n--------\nThe duration of the unavailability is a pre-",
+"start":"2026-12-18T00:15:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-18T00:15:00Z",
+"2026-12-19T00:15:00Z",
+915
+]
+],
+"v":1
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
