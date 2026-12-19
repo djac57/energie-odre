@@ -172747,12 +172747,12 @@
 },
 "EDF-05470_EDF_T_00349944":{
 "eic":"17W100P100P0118M",
-"end":"2026-12-20T00:00:00Z",
+"end":"2026-12-20T03:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 3",
-"pub":"2026-12-18T17:16:58Z",
+"pub":"2026-12-19T18:14:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Indisponibilité fortuite\n--------\nForced unavailability.",
 "start":"2026-12-18T00:15:00Z",
@@ -172760,11 +172760,11 @@
 "steps":[
 [
 "2026-12-18T00:15:00Z",
-"2026-12-20T00:00:00Z",
+"2026-12-20T03:00:00Z",
 915
 ]
 ],
-"v":3
+"v":4
 },
 "EDF-05470_EDF_T_00350007":{
 "eic":"17W100P100P0091G",
@@ -172999,24 +172999,24 @@
 },
 "EDF-05470_EDF_T_00350397":{
 "eic":"17W100P100P0118M",
-"end":"2026-12-21T01:00:00Z",
+"end":"2026-12-21T04:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 3",
-"pub":"2026-12-19T11:03:59Z",
+"pub":"2026-12-19T18:17:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours - prochain palier : 98 MW\nMontée en cours à 98 MW : en 1h - Palier à 98 MW : 15h  - Montée à 905 MW : 9h \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n--------\nUnit is currently ramping up by steps - next step : 98 MW\nCurrent r",
-"start":"2026-12-20T00:00:00Z",
+"start":"2026-12-20T03:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-20T00:00:00Z",
-"2026-12-21T01:00:00Z",
+"2026-12-20T03:00:00Z",
+"2026-12-21T04:00:00Z",
 10
 ]
 ],
-"v":1
+"v":2
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
