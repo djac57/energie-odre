@@ -171261,7 +171261,7 @@
 "kind":"PLANNED",
 "mw":580,
 "name":"CORDEMAIS 5",
-"pub":"2026-12-18T15:47:00Z",
+"pub":"2026-12-19T08:28:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"https://iip.cloud-rte-france.com/en/other-market-information/7554-EDF-0000000000000000",
 "start":"2026-12-20T22:00:00Z",
@@ -171273,7 +171273,7 @@
 580
 ]
 ],
-"v":3
+"v":5
 },
 "EDF-05470_EDF_T_00347767":{
 "eic":"17W100P100P0033U",
@@ -172768,12 +172768,12 @@
 },
 "EDF-05470_EDF_T_00350007":{
 "eic":"17W100P100P0091G",
-"end":"2026-12-19T05:00:00Z",
+"end":"2026-12-19T08:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":1310,
 "name":"BELLEVILLE 2",
-"pub":"2026-12-19T00:20:59Z",
+"pub":"2026-12-19T07:56:00Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-18T09:00:00Z",
@@ -172781,11 +172781,11 @@
 "steps":[
 [
 "2026-12-18T09:00:00Z",
-"2026-12-19T05:00:00Z",
+"2026-12-19T08:00:00Z",
 1310
 ]
 ],
-"v":3
+"v":6
 },
 "EDF-05470_EDF_T_00350018":{
 "eic":"17W100P100P0127L",
@@ -172852,12 +172852,12 @@
 },
 "EDF-05470_EDF_T_00350055":{
 "eic":"17W100P100P0108P",
-"end":"2026-12-20T23:00:00Z",
+"end":"2026-12-21T05:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":905,
 "name":"CHINON 3",
-"pub":"2026-12-18T08:16:00Z",
+"pub":"2026-12-19T07:17:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours\n--------\nUnit is currently ramping up by steps",
 "start":"2026-12-20T22:00:00Z",
@@ -172865,11 +172865,11 @@
 "steps":[
 [
 "2026-12-20T22:00:00Z",
-"2026-12-20T23:00:00Z",
+"2026-12-21T05:00:00Z",
 855
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00350154":{
 "eic":"17W100P100P0115S",
@@ -172899,7 +172899,7 @@
 "kind":"PLANNED",
 "mw":580,
 "name":"CORDEMAIS 5",
-"pub":"2026-12-18T15:46:00Z",
+"pub":"2026-12-19T08:28:01Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Le placement de ce palier pourra être modifié en fonction des conditions économiques\n--------\nThe planning of this load step could change depending on economic conditions",
 "start":"2026-12-20T19:00:00Z",
@@ -172911,7 +172911,7 @@
 220
 ]
 ],
-"v":1
+"v":3
 },
 "EDF-05470_EDF_T_00350158":{
 "eic":"17W100P100P0152M",
