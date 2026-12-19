@@ -171718,24 +171718,24 @@
 },
 "EDF-05470_EDF_T_00348863":{
 "eic":"17W100P100P0130W",
-"end":"2026-12-19T22:00:00Z",
+"end":"2026-12-20T09:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":910,
 "name":"GRAVELINES 1",
-"pub":"2026-12-18T08:22:15Z",
+"pub":"2026-12-19T01:19:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Remontée par paliers en cours\nProchain palier : 720 MW\n--------\nUnit is currently ramping up by steps\nNext step : 720 MW.",
+"remarks":"Remontée par paliers en cours\nProchain palier : PMD\n--------\nUnit is currently ramping up by steps\nNext step : PMD MW.",
 "start":"2026-12-13T19:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-13T19:00:00Z",
-"2026-12-19T22:00:00Z",
-574
+"2026-12-20T09:00:00Z",
+135
 ]
 ],
-"v":21
+"v":23
 },
 "EDF-05470_EDF_T_00348871":{
 "eic":"17W100P100P0018Q",
@@ -172768,12 +172768,12 @@
 },
 "EDF-05470_EDF_T_00350007":{
 "eic":"17W100P100P0091G",
-"end":"2026-12-19T03:00:00Z",
+"end":"2026-12-19T05:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":1310,
 "name":"BELLEVILLE 2",
-"pub":"2026-12-18T08:03:59Z",
+"pub":"2026-12-19T00:20:59Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-18T09:00:00Z",
@@ -172781,11 +172781,11 @@
 "steps":[
 [
 "2026-12-18T09:00:00Z",
-"2026-12-19T03:00:00Z",
+"2026-12-19T05:00:00Z",
 1310
 ]
 ],
-"v":2
+"v":3
 },
 "EDF-05470_EDF_T_00350018":{
 "eic":"17W100P100P0127L",
