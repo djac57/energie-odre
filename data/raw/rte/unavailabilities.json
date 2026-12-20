@@ -172999,24 +172999,24 @@
 },
 "EDF-05470_EDF_T_00350397":{
 "eic":"17W100P100P0118M",
-"end":"2026-12-20T19:30:00Z",
+"end":"2026-12-20T23:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 3",
-"pub":"2026-12-20T12:19:00Z",
+"pub":"2026-12-20T17:57:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Remontée par paliers en cours - prochain palier : 138 MW\nMontée en cours à 138 MW : en 1h - Palier à 138 MW : 1h  - Montée à 905 MW : 2h30 \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n--------\nUnit is currently ramping up by steps - next step : 138 MW\nCurr",
+"remarks":"Remontée par paliers en cours - prochain palier : 905MW\n Palier à 138 MW : 5h  - Montée à 905 MW : 2h30 \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n--------\nUnit is currently ramping up by steps - next step : 905 MW\n Threshold at 138 MW: 5h - Ramp-up to 9",
 "start":"2026-12-20T15:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-20T15:00:00Z",
-"2026-12-20T19:30:00Z",
-905
+"2026-12-20T23:30:00Z",
+777
 ]
 ],
-"v":4
+"v":7
 },
 "EDF-05470_EDF_T_00350463":{
 "eic":"17W100P100P0141R",
@@ -173059,6 +173059,27 @@
 ]
 ],
 "v":1
+},
+"EDF-05470_EDF_T_00350600":{
+"eic":"17W100P100P0147F",
+"end":"2026-12-20T15:13:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":915,
+"name":"ST LAURENT 1",
+"pub":"2026-12-20T15:15:00Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Essai à puissance stable.\nLe niveau de puissance pourra être réinterrogé si les conditions économiques le justifient.\n--------\nTest at stable power.\nThe power level will be reassessed depending on economic conditions.",
+"start":"2026-12-20T14:00:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-20T14:00:00Z",
+"2026-12-20T15:13:00Z",
+115
+]
+],
+"v":2
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
