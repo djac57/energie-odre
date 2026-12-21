@@ -172999,24 +172999,24 @@
 },
 "EDF-05470_EDF_T_00350397":{
 "eic":"17W100P100P0118M",
-"end":"2026-12-21T00:30:00Z",
+"end":"2026-12-21T01:45:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 3",
-"pub":"2026-12-20T20:48:00Z",
+"pub":"2026-12-21T00:48:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Remontée par paliers en cours - prochain palier : 905MW\n Palier à 138 MW : 5h  - Montée à 905 MW : 2h30 \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n--------\nUnit is currently ramping up by steps - next step : 905 MW\n Threshold at 138 MW: 5h - Ramp-up to 9",
+"remarks":"Remontée par paliers en cours - prochain palier : 905MW\n Montée à 905 MW : 1h\nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n--------\nUnit is currently ramping up by steps - next step : 905 MW\n Ramp-up to 905 MW : 1:00\nThe indicated duration could be reassess",
 "start":"2026-12-20T15:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-20T15:00:00Z",
-"2026-12-21T00:30:00Z",
-777
+"2026-12-21T01:45:00Z",
+440
 ]
 ],
-"v":8
+"v":10
 },
 "EDF-05470_EDF_T_00350463":{
 "eic":"17W100P100P0141R",
@@ -173080,6 +173080,48 @@
 ]
 ],
 "v":2
+},
+"EDF-05470_EDF_T_00350627":{
+"eic":"17W100P100P00982",
+"end":"2026-12-21T23:42:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":880,
+"name":"BUGEY 4",
+"pub":"2026-12-20T23:44:59Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.\nUne nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.\n--------\nThe duration of the unavailability is a pre-",
+"start":"2026-12-20T23:42:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-20T23:42:00Z",
+"2026-12-21T23:42:00Z",
+880
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00350644":{
+"eic":"17W100P100P0103Z",
+"end":"2026-12-22T01:04:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":1300,
+"name":"CATTENOM 2",
+"pub":"2026-12-21T01:08:59Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.\nUne nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.\n--------\nThe duration of the unavailability is a pre-",
+"start":"2026-12-21T01:04:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-21T01:04:00Z",
+"2026-12-22T01:04:00Z",
+1210
+]
+],
+"v":1
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
