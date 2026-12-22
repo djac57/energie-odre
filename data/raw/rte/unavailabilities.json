@@ -173123,27 +173123,6 @@
 ],
 "v":10
 },
-"EDF-05470_EDF_T_00350463":{
-"eic":"17W100P100P0141R",
-"end":"2026-12-23T02:00:00Z",
-"fuel":"NUCLEAR",
-"kind":"PLANNED",
-"mw":1330,
-"name":"PALUEL 3",
-"pub":"2026-12-22T00:55:00Z",
-"reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Essai programmé.\n--------\nPlanned test.",
-"start":"2026-12-23T01:30:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2026-12-23T01:30:00Z",
-"2026-12-23T02:00:00Z",
-715
-]
-],
-"v":2
-},
 "EDF-05470_EDF_T_00350599":{
 "eic":"17W100P100P0148D",
 "end":"2026-12-20T17:00:00Z",
@@ -173230,24 +173209,24 @@
 },
 "EDF-05470_EDF_T_00350693":{
 "eic":"17W100P100P0139E",
-"end":"2026-12-23T15:00:00Z",
+"end":"2026-12-23T08:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":1330,
 "name":"PALUEL 1",
-"pub":"2026-12-21T07:03:00Z",
+"pub":"2026-12-22T06:46:59Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
-"start":"2026-12-23T12:00:00Z",
+"start":"2026-12-23T06:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-23T12:00:00Z",
-"2026-12-23T15:00:00Z",
-105
+"2026-12-23T06:00:00Z",
+"2026-12-23T08:00:00Z",
+132
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00350701":{
 "eic":"17W100P100P0144L",
@@ -173311,6 +173290,27 @@
 ]
 ],
 "v":2
+},
+"EDF-05470_EDF_T_00350956":{
+"eic":"17W100P100P00982",
+"end":"2027-02-19T23:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":880,
+"name":"BUGEY 4",
+"pub":"2026-12-22T08:28:00Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Baisse avant arrêt \nBaisse à 100MW : [2h] – palier à 100MW : [1h] baisse jusqu’à découplage : [1h]\n_______________\nUnit Ramping down before outage \nRamp down to 100MW : [2h] – threshold at 100MW : [1h] - ramp down until decoupling : [1h]",
+"start":"2027-02-19T21:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2027-02-19T21:00:00Z",
+"2027-02-19T23:00:00Z",
+780
+]
+],
+"v":1
 },
 "ENG-1383f88418216421d8a3":{
 "eic":"17W100P100P0332K",
@@ -184818,12 +184818,12 @@
 },
 "TRF-ID20261217173239":{
 "eic":"17W000001468590C",
-"end":"2026-12-22T17:00:00Z",
+"end":"2026-12-22T09:30:00Z",
 "fuel":"FOSSIL_GAS",
 "kind":"PLANNED",
 "mw":120,
 "name":"COGENERATION NORMANDIE (AMFARD) TRAIN 15",
-"pub":"2026-12-17T16:37:59Z",
+"pub":"2026-12-22T07:58:01Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-20T13:00:00Z",
@@ -184831,11 +184831,11 @@
 "steps":[
 [
 "2026-12-20T13:00:00Z",
-"2026-12-22T17:00:00Z",
+"2026-12-22T09:30:00Z",
 120
 ]
 ],
-"v":1
+"v":2
 },
 "TRF-Train14_20250722121000":{
 "eic":"17W000001468589Y",
