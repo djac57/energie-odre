@@ -161785,12 +161785,12 @@
 },
 "EDF-05470_EDF_T_00327766":{
 "eic":"17W100P100P0132S",
-"end":"2026-12-25T22:00:00Z",
+"end":"2027-01-03T22:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":910,
 "name":"GRAVELINES 3",
-"pub":"2026-12-03T17:38:48Z",
+"pub":"2026-12-21T21:04:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours.\n-------------------------------------\nAprès son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera",
 "start":"2026-09-18T21:00:00Z",
@@ -161798,11 +161798,11 @@
 "steps":[
 [
 "2026-09-18T21:00:00Z",
-"2026-12-25T22:00:00Z",
+"2027-01-03T22:00:00Z",
 910
 ]
 ],
-"v":3
+"v":4
 },
 "EDF-05470_EDF_T_00327772":{
 "eic":"17W100P100P0132S",
@@ -173125,24 +173125,24 @@
 },
 "EDF-05470_EDF_T_00350463":{
 "eic":"17W100P100P0141R",
-"end":"2026-12-22T02:00:00Z",
+"end":"2026-12-23T02:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":1330,
 "name":"PALUEL 3",
-"pub":"2026-12-20T06:49:00Z",
+"pub":"2026-12-22T00:55:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Essai programmé.\n--------\nPlanned test.",
-"start":"2026-12-22T01:30:00Z",
+"start":"2026-12-23T01:30:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-22T01:30:00Z",
-"2026-12-22T02:00:00Z",
+"2026-12-23T01:30:00Z",
+"2026-12-23T02:00:00Z",
 715
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00350599":{
 "eic":"17W100P100P0148D",
