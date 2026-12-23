@@ -173062,24 +173062,24 @@
 },
 "EDF-05470_EDF_T_00350055":{
 "eic":"17W100P100P0108P",
-"end":"2026-12-24T00:00:00Z",
+"end":"2026-12-24T03:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":905,
 "name":"CHINON 3",
-"pub":"2026-12-23T17:29:00Z",
+"pub":"2026-12-23T21:52:27Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Remontée par paliers en cours - prochain palier : 410MW\nMontée à 410MW : 1h30  - Palier à 410MW : 3h30 - disponible sans contrainte après le palier \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n-\nUnit is currently ramping up by steps - next step : 410MW\nRam",
+"remarks":"Remontée par paliers en cours - prochain palier : 410MW\nMontée à 410MW : 2h45  - Palier à 410MW : 2h30 - disponible sans contrainte après le palier \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n-\nUnit is currently ramping up by steps - next step : 410MW\nRam",
 "start":"2026-12-23T19:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-23T19:00:00Z",
-"2026-12-24T00:00:00Z",
-895
+"2026-12-24T03:00:00Z",
+865
 ]
 ],
-"v":17
+"v":18
 },
 "EDF-05470_EDF_T_00350154":{
 "eic":"17W100P100P0115S",
@@ -173272,12 +173272,12 @@
 },
 "EDF-05470_EDF_T_00350627":{
 "eic":"17W100P100P00982",
-"end":"2026-12-24T11:00:00Z",
+"end":"2026-12-26T08:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-22T15:45:59Z",
+"pub":"2026-12-23T18:29:00Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-20T23:42:00Z",
@@ -173285,11 +173285,11 @@
 "steps":[
 [
 "2026-12-20T23:42:00Z",
-"2026-12-24T11:00:00Z",
+"2026-12-26T08:00:00Z",
 880
 ]
 ],
-"v":4
+"v":5
 },
 "EDF-05470_EDF_T_00350644":{
 "eic":"17W100P100P0103Z",
@@ -173356,24 +173356,24 @@
 },
 "EDF-05470_EDF_T_00350727":{
 "eic":"17W100P100P00982",
-"end":"2026-12-24T21:00:00Z",
+"end":"2026-12-26T18:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-22T15:47:00Z",
+"pub":"2026-12-23T18:29:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
-"start":"2026-12-24T11:00:00Z",
+"start":"2026-12-26T08:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-24T11:00:00Z",
-"2026-12-24T21:00:00Z",
+"2026-12-26T08:00:00Z",
+"2026-12-26T18:00:00Z",
 2
 ]
 ],
-"v":3
+"v":4
 },
 "EDF-05470_EDF_T_00350751":{
 "eic":"17W100P100P0047J",
