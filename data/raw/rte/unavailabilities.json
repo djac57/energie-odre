@@ -26900,6 +26900,27 @@
 ],
 "v":2
 },
+"EC-EDF-05470-EDF-T-00187709":{
+"eic":"17W100P100P0135M",
+"end":"2028-04-13T22:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":910,
+"name":"GRAVELINES 5",
+"pub":"2025-05-28T10:44:17Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"After its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at least 48 hours.\n-------------------------------------\nAprès son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera",
+"start":"2028-01-21T23:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2028-01-21T23:00:00Z",
+"2028-04-13T22:00:00Z",
+910
+]
+],
+"v":3
+},
 "EC-GDFS-101d5598e67714359a17":{
 "eic":"17W100P100P0332K",
 "end":"2026-06-24T22:00:00Z",
@@ -173062,24 +173083,24 @@
 },
 "EDF-05470_EDF_T_00350055":{
 "eic":"17W100P100P0108P",
-"end":"2026-12-24T03:00:00Z",
+"end":"2026-12-24T07:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":905,
 "name":"CHINON 3",
-"pub":"2026-12-23T21:52:27Z",
+"pub":"2026-12-24T02:48:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Remontée par paliers en cours - prochain palier : 410MW\nMontée à 410MW : 2h45  - Palier à 410MW : 2h30 - disponible sans contrainte après le palier \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n-\nUnit is currently ramping up by steps - next step : 410MW\nRam",
+"remarks":"Remontée par paliers en cours - prochain palier : 410MW\nPalier à 410MW : 5h45 - disponible sans contrainte après le palier \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n-\nUnit is currently ramping up by steps - next step : 410MW\nThreshold at 410MW : 5h45  -",
 "start":"2026-12-23T19:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-23T19:00:00Z",
-"2026-12-24T03:00:00Z",
-865
+"2026-12-24T07:00:00Z",
+495
 ]
 ],
-"v":18
+"v":20
 },
 "EDF-05470_EDF_T_00350154":{
 "eic":"17W100P100P0115S",
@@ -173479,6 +173500,27 @@
 ]
 ],
 "v":1
+},
+"EDF-05470_EDF_T_00351314":{
+"eic":"17W100P100P0145J",
+"end":"2026-12-24T02:22:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":1335,
+"name":"ST ALBAN 1",
+"pub":"2026-12-24T02:24:00Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.\nUne nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.\n--------\nThe duration of the unavailability is a pre-",
+"start":"2026-12-24T02:18:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-24T02:18:00Z",
+"2026-12-24T02:22:00Z",
+670
+]
+],
+"v":2
 },
 "GAZ-GEN-67073":{
 "eic":"17W100P100P03655",
