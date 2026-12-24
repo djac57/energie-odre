@@ -736,12 +736,12 @@
 },
 "CGV-IndispoCogeVTY1412":{
 "eic":"17W000000989066M",
-"end":"2026-12-28T11:00:00Z",
+"end":"2026-12-24T08:00:00Z",
 "fuel":"FOSSIL_GAS",
 "kind":"UNPLANNED",
 "mw":125,
 "name":"FR_CPCUCOGEVI_GP",
-"pub":"2026-12-20T08:19:01Z",
+"pub":"2026-12-24T07:58:00Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-15T23:00:00Z",
@@ -749,11 +749,11 @@
 "steps":[
 [
 "2026-12-15T23:00:00Z",
-"2026-12-28T11:00:00Z",
+"2026-12-24T08:00:00Z",
 125
 ]
 ],
-"v":3
+"v":4
 },
 "CGV-IndispoCogeVTY1910":{
 "eic":"17W000000989066M",
@@ -104922,7 +104922,7 @@
 "kind":"PLANNED",
 "mw":152,
 "name":"SUPER BISSORTE 2",
-"pub":"2026-12-23T10:38:03Z",
+"pub":"2026-12-24T09:54:02Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-07T06:00:00Z",
@@ -104934,7 +104934,7 @@
 152
 ]
 ],
-"v":5
+"v":6
 },
 "EDF-05470_EDF_H_00135267":{
 "eic":"17W100P100P0067D",
@@ -112603,24 +112603,24 @@
 },
 "EDF-05470_EDF_H_00136913":{
 "eic":"17W100P100P0084D",
-"end":"2026-12-24T16:00:00Z",
+"end":"2026-12-24T10:05:00Z",
 "fuel":"HYDRO_PUMPED_STORAGE",
 "kind":"UNPLANNED",
 "mw":152,
 "name":"SUPER BISSORTE 3",
-"pub":"2026-12-23T16:17:03Z",
+"pub":"2026-12-24T10:40:59Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-23T16:10:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-23T16:10:00Z",
-"2026-12-24T16:00:00Z",
+"2026-12-24T10:05:00Z",
 152
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
@@ -173083,24 +173083,24 @@
 },
 "EDF-05470_EDF_T_00350055":{
 "eic":"17W100P100P0108P",
-"end":"2026-12-24T07:00:00Z",
+"end":"2026-12-24T17:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":905,
 "name":"CHINON 3",
-"pub":"2026-12-24T02:48:00Z",
+"pub":"2026-12-24T10:41:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"Remontée par paliers en cours - prochain palier : 410MW\nPalier à 410MW : 5h45 - disponible sans contrainte après le palier \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n-\nUnit is currently ramping up by steps - next step : 410MW\nThreshold at 410MW : 5h45  -",
+"remarks":"Remontée par paliers en cours - prochain palier : 410MW\nPalier à 410MW : 6h30- disponible sans contrainte après le palier \nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n-\nUnit is currently ramping up by steps - next step : 410MW\nThreshold at 410MW : 6:30  - ",
 "start":"2026-12-23T19:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
 "2026-12-23T19:00:00Z",
-"2026-12-24T07:00:00Z",
+"2026-12-24T17:00:00Z",
 495
 ]
 ],
-"v":20
+"v":22
 },
 "EDF-05470_EDF_T_00350154":{
 "eic":"17W100P100P0115S",
@@ -173521,6 +173521,48 @@
 ]
 ],
 "v":2
+},
+"EDF-05470_EDF_T_00351376":{
+"eic":"17W100P100P0122V",
+"end":"2026-12-26T17:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":890,
+"name":"DAMPIERRE 3",
+"pub":"2026-12-24T06:53:04Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Essai programmé.\n--------\nPlanned test.",
+"start":"2026-12-26T16:30:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-26T16:30:00Z",
+"2026-12-26T17:00:00Z",
+452
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00351380":{
+"eic":"17W100P100P0109N",
+"end":"2026-12-27T00:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":905,
+"name":"CHINON 4",
+"pub":"2026-12-24T07:01:00Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"",
+"start":"2026-12-26T22:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-26T22:00:00Z",
+"2026-12-27T00:00:00Z",
+125
+]
+],
+"v":1
 },
 "GAZ-GEN-67073":{
 "eic":"17W100P100P03655",
