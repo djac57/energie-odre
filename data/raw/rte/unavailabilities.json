@@ -173125,12 +173125,12 @@
 },
 "EDF-05470_EDF_T_00350055":{
 "eic":"17W100P100P0108P",
-"end":"2026-12-24T21:00:00Z",
+"end":"2026-12-25T00:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":905,
 "name":"CHINON 3",
-"pub":"2026-12-24T16:17:00Z",
+"pub":"2026-12-24T23:12:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée par paliers en cours - prochain palier : 410MW\nTemps restant au palier à 410MW : 4h45 - disponible sans contrainte après le palier\nLes durées indiquées peuvent varier en fonction de l'évolution de paramètres techniques\n-\nUnit is currently ramping up by steps - next step : 410MW\nTime remaini",
 "start":"2026-12-23T19:00:00Z",
@@ -173138,11 +173138,11 @@
 "steps":[
 [
 "2026-12-23T19:00:00Z",
-"2026-12-24T21:00:00Z",
+"2026-12-25T00:30:00Z",
 495
 ]
 ],
-"v":23
+"v":26
 },
 "EDF-05470_EDF_T_00350154":{
 "eic":"17W100P100P0115S",
