@@ -173335,12 +173335,12 @@
 },
 "EDF-05470_EDF_T_00350627":{
 "eic":"17W100P100P00982",
-"end":"2026-12-26T08:00:00Z",
+"end":"2026-12-26T19:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-23T18:29:00Z",
+"pub":"2026-12-25T10:06:18Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-20T23:42:00Z",
@@ -173348,11 +173348,11 @@
 "steps":[
 [
 "2026-12-20T23:42:00Z",
-"2026-12-26T08:00:00Z",
+"2026-12-26T19:00:00Z",
 880
 ]
 ],
-"v":5
+"v":6
 },
 "EDF-05470_EDF_T_00350644":{
 "eic":"17W100P100P0103Z",
@@ -173419,24 +173419,24 @@
 },
 "EDF-05470_EDF_T_00350727":{
 "eic":"17W100P100P00982",
-"end":"2026-12-26T18:00:00Z",
+"end":"2026-12-27T05:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-23T18:29:59Z",
+"pub":"2026-12-25T10:07:58Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
-"start":"2026-12-26T08:00:00Z",
+"start":"2026-12-26T19:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-26T08:00:00Z",
-"2026-12-26T18:00:00Z",
+"2026-12-26T19:00:00Z",
+"2026-12-27T05:00:00Z",
 2
 ]
 ],
-"v":4
+"v":5
 },
 "EDF-05470_EDF_T_00350751":{
 "eic":"17W100P100P0047J",
