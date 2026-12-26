@@ -112685,6 +112685,27 @@
 ],
 "v":2
 },
+"EDF-05470_EDF_H_00136930":{
+"eic":"17W100P100P00788",
+"end":"2026-12-26T20:00:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":202,
+"name":"REVIN 3",
+"pub":"2026-12-26T15:50:01Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-26T15:10:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-26T15:10:00Z",
+"2026-12-26T20:00:00Z",
+202
+]
+],
+"v":1
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
@@ -173356,12 +173377,12 @@
 },
 "EDF-05470_EDF_T_00350627":{
 "eic":"17W100P100P00982",
-"end":"2026-12-26T14:00:00Z",
+"end":"2026-12-26T15:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-26T07:21:31Z",
+"pub":"2026-12-26T14:47:59Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-20T23:42:00Z",
@@ -173369,11 +173390,11 @@
 "steps":[
 [
 "2026-12-20T23:42:00Z",
-"2026-12-26T14:00:00Z",
+"2026-12-26T15:00:00Z",
 880
 ]
 ],
-"v":7
+"v":9
 },
 "EDF-05470_EDF_T_00350644":{
 "eic":"17W100P100P0103Z",
@@ -173440,24 +173461,24 @@
 },
 "EDF-05470_EDF_T_00350727":{
 "eic":"17W100P100P00982",
-"end":"2026-12-27T00:00:00Z",
+"end":"2026-12-27T01:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-26T07:22:23Z",
+"pub":"2026-12-26T14:48:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
-"start":"2026-12-26T14:00:00Z",
+"start":"2026-12-26T15:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-26T14:00:00Z",
-"2026-12-27T00:00:00Z",
+"2026-12-26T15:00:00Z",
+"2026-12-27T01:00:00Z",
 2
 ]
 ],
-"v":6
+"v":8
 },
 "EDF-05470_EDF_T_00350751":{
 "eic":"17W100P100P0047J",
