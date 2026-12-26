@@ -112687,24 +112687,24 @@
 },
 "EDF-05470_EDF_H_00136930":{
 "eic":"17W100P100P00788",
-"end":"2026-12-26T20:00:00Z",
+"end":"2026-12-26T17:26:00Z",
 "fuel":"HYDRO_PUMPED_STORAGE",
 "kind":"UNPLANNED",
 "mw":202,
 "name":"REVIN 3",
-"pub":"2026-12-26T15:50:01Z",
+"pub":"2026-12-26T17:30:01Z",
 "reason":"FAILURE",
 "remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
 "start":"2026-12-26T15:10:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-26T15:10:00Z",
-"2026-12-26T20:00:00Z",
+"2026-12-26T17:26:00Z",
 202
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
@@ -173461,12 +173461,12 @@
 },
 "EDF-05470_EDF_T_00350727":{
 "eic":"17W100P100P00982",
-"end":"2026-12-27T01:00:00Z",
+"end":"2026-12-27T01:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-26T14:48:59Z",
+"pub":"2026-12-26T17:33:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
 "start":"2026-12-26T15:00:00Z",
@@ -173474,11 +173474,11 @@
 "steps":[
 [
 "2026-12-26T15:00:00Z",
-"2026-12-27T01:00:00Z",
+"2026-12-27T01:30:00Z",
 2
 ]
 ],
-"v":8
+"v":9
 },
 "EDF-05470_EDF_T_00350751":{
 "eic":"17W100P100P0047J",
@@ -173655,19 +173655,19 @@
 "kind":"PLANNED",
 "mw":910,
 "name":"BLAYAIS 3",
-"pub":"2026-12-24T16:09:06Z",
+"pub":"2026-12-26T16:48:00Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
-"start":"2026-12-26T23:00:00Z",
+"start":"2026-12-27T01:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-26T23:00:00Z",
+"2026-12-27T01:00:00Z",
 "2027-01-01T19:00:00Z",
 910
 ]
 ],
-"v":3
+"v":4
 },
 "EDF-05470_EDF_T_00351483":{
 "eic":"17W100P100P0130W",
@@ -173794,6 +173794,27 @@
 ]
 ],
 "v":1
+},
+"EDF-05470_EDF_T_00351883":{
+"eic":"17W100P100P00982",
+"end":"2026-12-26T18:37:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":880,
+"name":"BUGEY 4",
+"pub":"2026-12-26T18:39:03Z",
+"reason":"FAILURE",
+"remarks":"",
+"start":"2026-12-26T17:04:00Z",
+"status":"INACTIVE",
+"steps":[
+[
+"2026-12-26T17:04:00Z",
+"2026-12-26T18:37:00Z",
+750
+]
+],
+"v":3
 },
 "GAZ-GEN-67073":{
 "eic":"17W100P100P03655",
