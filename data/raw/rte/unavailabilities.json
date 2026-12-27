@@ -173461,12 +173461,12 @@
 },
 "EDF-05470_EDF_T_00350727":{
 "eic":"17W100P100P00982",
-"end":"2026-12-27T01:30:00Z",
+"end":"2026-12-27T00:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":880,
 "name":"BUGEY 4",
-"pub":"2026-12-26T17:33:00Z",
+"pub":"2026-12-26T21:10:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
 "start":"2026-12-26T15:00:00Z",
@@ -173474,11 +173474,11 @@
 "steps":[
 [
 "2026-12-26T15:00:00Z",
-"2026-12-27T01:30:00Z",
+"2026-12-27T00:00:00Z",
 2
 ]
 ],
-"v":9
+"v":10
 },
 "EDF-05470_EDF_T_00350751":{
 "eic":"17W100P100P0047J",
@@ -173655,19 +173655,19 @@
 "kind":"PLANNED",
 "mw":910,
 "name":"BLAYAIS 3",
-"pub":"2026-12-26T16:48:00Z",
+"pub":"2026-12-26T21:39:05Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
-"start":"2026-12-27T01:00:00Z",
+"start":"2026-12-27T00:00:00Z",
 "status":"ACTIVE",
 "steps":[
 [
-"2026-12-27T01:00:00Z",
+"2026-12-27T00:00:00Z",
 "2027-01-01T19:00:00Z",
 910
 ]
 ],
-"v":4
+"v":5
 },
 "EDF-05470_EDF_T_00351483":{
 "eic":"17W100P100P0130W",
