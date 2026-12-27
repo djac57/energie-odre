@@ -171718,12 +171718,12 @@
 },
 "EDF-05470_EDF_T_00347963":{
 "eic":"17W100P100P0138G",
-"end":"2026-12-29T17:00:00Z",
+"end":"2026-12-29T14:30:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":1310,
 "name":"NOGENT 2",
-"pub":"2026-12-09T12:07:49Z",
+"pub":"2026-12-27T06:29:59Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-28T23:00:00Z",
@@ -171731,11 +171731,11 @@
 "steps":[
 [
 "2026-12-28T23:00:00Z",
-"2026-12-29T17:00:00Z",
+"2026-12-29T14:30:00Z",
 710
 ]
 ],
-"v":1
+"v":2
 },
 "EDF-05470_EDF_T_00348192":{
 "eic":"17W100P100P0119K",
@@ -173815,6 +173815,48 @@
 ]
 ],
 "v":3
+},
+"EDF-05470_EDF_T_00351925":{
+"eic":"17W100P100P0146H",
+"end":"2026-12-29T19:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":1335,
+"name":"ST ALBAN 2",
+"pub":"2026-12-27T06:31:00Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Essai programmé.\n--------\nPlanned test.",
+"start":"2026-12-29T18:30:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-29T18:30:00Z",
+"2026-12-29T19:00:00Z",
+785
+]
+],
+"v":1
+},
+"EDF-05470_EDF_T_00351926":{
+"eic":"17W100P100P0147F",
+"end":"2026-12-27T09:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":915,
+"name":"ST LAURENT 1",
+"pub":"2026-12-27T04:36:00Z",
+"reason":"FAILURE",
+"remarks":"",
+"start":"2026-12-27T04:30:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-27T04:30:00Z",
+"2026-12-27T09:00:00Z",
+705
+]
+],
+"v":2
 },
 "GAZ-GEN-67073":{
 "eic":"17W100P100P03655",
