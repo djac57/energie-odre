@@ -24613,12 +24613,12 @@
 },
 "EC-EDF-05470-EDF-T-00090867":{
 "eic":"17W100P100P0126N",
-"end":"2026-12-31T22:00:00Z",
+"end":"2027-01-09T22:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"PLANNED",
 "mw":1330,
 "name":"FLAMANVILLE 1",
-"pub":"2026-12-18T10:37:15Z",
+"pub":"2026-12-27T19:38:52Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Après son recouplage, la tranche remontera progressivement par palier de charge à sa pleine puissance. La remontée durera au moins 48h.\n-------------------------------------\nAfter its restart, the plant will gradually return by various load thresholds to full power. The ramp-up period will take at l",
 "start":"2026-09-17T15:00:00Z",
@@ -24626,11 +24626,11 @@
 "steps":[
 [
 "2026-09-17T15:00:00Z",
-"2026-12-31T22:00:00Z",
+"2027-01-09T22:00:00Z",
 1330
 ]
 ],
-"v":39
+"v":41
 },
 "EC-EDF-05470-EDF-T-00090875":{
 "eic":"17W100P100P0136K",
@@ -173900,6 +173900,27 @@
 ],
 "v":1
 },
+"EDF-05470_EDF_T_00352109":{
+"eic":"17W100P100P0130W",
+"end":"2026-12-28T23:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"PLANNED",
+"mw":910,
+"name":"GRAVELINES 1",
+"pub":"2026-12-27T22:15:00Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Baisse avant arrêt\nBaisse à 100 MW : 50min - palier à 100 MW : 1h - baisse jusqu'à découplage\n--------\nUnit Ramping down before outage\nRamp down to 100 MW : 50min - threshold at 100 MW : 1h - ramp down until decoupling.",
+"start":"2026-12-28T21:50:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-28T21:50:00Z",
+"2026-12-28T23:00:00Z",
+810
+]
+],
+"v":1
+},
 "GAZ-GEN-67073":{
 "eic":"17W100P100P03655",
 "end":"2025-11-07T23:15:00Z",
@@ -184378,24 +184399,24 @@
 },
 "TDE-20261203_500046630":{
 "eic":"17W000001023704Q",
-"end":"2026-12-27T22:59:00Z",
+"end":"2026-12-27T21:37:00Z",
 "fuel":"FOSSIL_GAS",
 "kind":"PLANNED",
 "mw":446,
 "name":"COMPAGNIE ELECTRIQUE DE BRETAGNE",
-"pub":"2026-12-23T15:04:00Z",
+"pub":"2026-12-27T21:39:07Z",
 "reason":"FORESEEN_MAINTENANCE",
 "remarks":"",
 "start":"2026-12-24T23:00:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-24T23:00:00Z",
-"2026-12-27T22:59:00Z",
+"2026-12-27T21:37:00Z",
 446
 ]
 ],
-"v":2
+"v":3
 },
 "TDE-20261207_600110540":{
 "eic":"17W100P100P0344D",
