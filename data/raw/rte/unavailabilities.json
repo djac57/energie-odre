@@ -174070,24 +174070,24 @@
 },
 "EDF-05470_EDF_T_00352290":{
 "eic":"17W100P100P0139E",
-"end":"2026-12-29T12:20:00Z",
+"end":"2026-12-28T13:25:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":1330,
 "name":"PALUEL 1",
-"pub":"2026-12-28T12:22:31Z",
-"reason":"COMPLEMENTARY_INFORMATION",
-"remarks":"La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h, évaluée sur la base du retour d'expérience sur le parc nucléaire.\nUne nouvelle version sera publiée en fonction des diagnostics et des analyses qui seront réalisés.\n--------\nThe duration of the unavailability is a pre-",
+"pub":"2026-12-28T13:26:58Z",
+"reason":"FAILURE",
+"remarks":"",
 "start":"2026-12-28T12:20:00Z",
-"status":"ACTIVE",
+"status":"INACTIVE",
 "steps":[
 [
 "2026-12-28T12:20:00Z",
-"2026-12-29T12:20:00Z",
+"2026-12-28T13:25:00Z",
 140
 ]
 ],
-"v":1
+"v":2
 },
 "GAZ-GEN-67073":{
 "eic":"17W100P100P03655",
