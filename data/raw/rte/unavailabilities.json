@@ -112706,6 +112706,27 @@
 ],
 "v":2
 },
+"EDF-05470_EDF_H_00136934":{
+"eic":"17W100P100P0074G",
+"end":"2026-12-28T06:48:00Z",
+"fuel":"HYDRO_PUMPED_STORAGE",
+"kind":"UNPLANNED",
+"mw":227,
+"name":"MONTEZIC 4",
+"pub":"2026-12-28T00:52:59Z",
+"reason":"FAILURE",
+"remarks":"La durée indiquée dans la première version est une durée par défaut qui sera affinée après analyse technique - The duration indicated in the first version is pre-defined and will be reassessed after technical analysis.",
+"start":"2026-12-28T00:48:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-28T00:48:00Z",
+"2026-12-28T06:48:00Z",
+227
+]
+],
+"v":1
+},
 "EDF-05470_EDF_T_00209969":{
 "eic":"17W100P100P00974",
 "end":"2028-05-23T22:00:00Z",
