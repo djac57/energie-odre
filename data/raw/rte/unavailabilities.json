@@ -174238,12 +174238,12 @@
 },
 "EDF-05470_EDF_T_00352517":{
 "eic":"17W100P100P0103Z",
-"end":"2026-12-31T01:00:00Z",
+"end":"2026-12-31T06:00:00Z",
 "fuel":"NUCLEAR",
 "kind":"UNPLANNED",
 "mw":1300,
 "name":"CATTENOM 2",
-"pub":"2026-12-30T14:06:01Z",
+"pub":"2026-12-30T21:05:01Z",
 "reason":"FAILURE",
 "remarks":"",
 "start":"2026-12-29T15:39:00Z",
@@ -174251,11 +174251,11 @@
 "steps":[
 [
 "2026-12-29T15:39:00Z",
-"2026-12-31T01:00:00Z",
+"2026-12-31T06:00:00Z",
 1300
 ]
 ],
-"v":3
+"v":4
 },
 "EDF-05470_EDF_T_00352527":{
 "eic":"17W100P100P0112Y",
@@ -174403,6 +174403,27 @@
 ]
 ],
 "v":4
+},
+"EDF-05470_EDF_T_00352767":{
+"eic":"17W100P100P0130W",
+"end":"2026-12-30T23:00:00Z",
+"fuel":"NUCLEAR",
+"kind":"UNPLANNED",
+"mw":910,
+"name":"GRAVELINES 1",
+"pub":"2026-12-30T21:08:24Z",
+"reason":"COMPLEMENTARY_INFORMATION",
+"remarks":"Remontée à puissance maximale sans palier.\n--------\nRamp-up to maximal power without load threshold.",
+"start":"2026-12-30T20:46:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2026-12-30T20:46:00Z",
+"2026-12-30T23:00:00Z",
+310
+]
+],
+"v":2
 },
 "GAZ-GEN-67073":{
 "eic":"17W100P100P03655",
