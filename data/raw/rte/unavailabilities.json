@@ -174719,27 +174719,6 @@
 ],
 "v":1
 },
-"EDF-05470_EDF_T_00353142":{
-"eic":"17W100P100P0147F",
-"end":"2027-01-03T16:00:00Z",
-"fuel":"NUCLEAR",
-"kind":"PLANNED",
-"mw":915,
-"name":"ST LAURENT 1",
-"pub":"2027-01-01T08:58:58Z",
-"reason":"FORESEEN_MAINTENANCE",
-"remarks":"",
-"start":"2027-01-03T14:00:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2027-01-03T14:00:00Z",
-"2027-01-03T16:00:00Z",
-115
-]
-],
-"v":1
-},
 "EDF-05470_EDF_T_00353145":{
 "eic":"17W100P100P0148D",
 "end":"2027-01-03T18:00:00Z",
@@ -174750,27 +174729,6 @@
 "pub":"2027-01-01T09:01:59Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Essai à puissance stable.\nLe niveau de puissance pourra être réinterrogé si les conditions économiques le justifient.\n--------\nTest at stable power.\nThe power level will be reassessed depending on economic conditions.",
-"start":"2027-01-03T16:00:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2027-01-03T16:00:00Z",
-"2027-01-03T18:00:00Z",
-115
-]
-],
-"v":1
-},
-"EDF-05470_EDF_T_00353146":{
-"eic":"17W100P100P0148D",
-"end":"2027-01-03T18:00:00Z",
-"fuel":"NUCLEAR",
-"kind":"PLANNED",
-"mw":915,
-"name":"ST LAURENT 2",
-"pub":"2027-01-01T09:03:00Z",
-"reason":"FORESEEN_MAINTENANCE",
-"remarks":"",
 "start":"2027-01-03T16:00:00Z",
 "status":"ACTIVE",
 "steps":[
