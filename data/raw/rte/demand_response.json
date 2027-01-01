@@ -35,6 +35,18 @@
 "nebef_rules_recognition":262,
 "trial_nebef_rules_agreement":0,
 "trial_nebef_rules_qualification":0
+},
+"2027-01":{
+"n":22,
+"names":[
+"ELAX ENERGIE",
+"FLEXCITY",
+"VOLTALIS"
+],
+"nebef_rules_qualification":3,
+"nebef_rules_recognition":22,
+"trial_nebef_rules_agreement":0,
+"trial_nebef_rules_qualification":0
 }
 },
 "volumes":{}
