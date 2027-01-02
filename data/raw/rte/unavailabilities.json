@@ -113063,6 +113063,27 @@
 ],
 "v":2
 },
+"EDF-05470_EDF_H_00136992":{
+"eic":"17W100P100P02837",
+"end":"2027-01-04T11:00:00Z",
+"fuel":"HYDRO_WATER_RESERVOIR",
+"kind":"PLANNED",
+"mw":123,
+"name":"COMBE D'AVRIEUX",
+"pub":"2027-01-02T13:01:00Z",
+"reason":"FORESEEN_MAINTENANCE",
+"remarks":"",
+"start":"2027-01-02T13:00:00Z",
+"status":"ACTIVE",
+"steps":[
+[
+"2027-01-02T13:00:00Z",
+"2027-01-04T11:00:00Z",
+123
+]
+],
+"v":1
+},
 "EDF-05470_EDF_T_00187692":{
 "eic":"17W100P100P0109N",
 "end":"2028-04-25T22:00:00Z",
@@ -171366,7 +171387,7 @@
 "kind":"PLANNED",
 "mw":915,
 "name":"CRUAS 2",
-"pub":"2027-01-02T11:14:01Z",
+"pub":"2027-01-02T14:58:00Z",
 "reason":"COMPLEMENTARY_INFORMATION",
 "remarks":"Remontée à puissance maximale sans palier\n--------------------------------\nRamp-up to maximal power without load threshold",
 "start":"2027-01-03T17:30:00Z",
@@ -171378,7 +171399,7 @@
 0
 ]
 ],
-"v":10
+"v":11
 },
 "EDF-05470_EDF_T_00346592":{
 "eic":"17W100P100P0047J",
@@ -174672,27 +174693,6 @@
 [
 "2027-01-02T07:00:00Z",
 "2027-01-02T09:00:00Z",
-100
-]
-],
-"v":1
-},
-"EDF-05470_EDF_T_00352838":{
-"eic":"17W100P100P0127L",
-"end":"2027-01-02T15:00:00Z",
-"fuel":"NUCLEAR",
-"kind":"PLANNED",
-"mw":1330,
-"name":"FLAMANVILLE 2",
-"pub":"2026-12-31T06:33:58Z",
-"reason":"FORESEEN_MAINTENANCE",
-"remarks":"",
-"start":"2027-01-02T14:00:00Z",
-"status":"ACTIVE",
-"steps":[
-[
-"2027-01-02T14:00:00Z",
-"2027-01-02T15:00:00Z",
 100
 ]
 ],
